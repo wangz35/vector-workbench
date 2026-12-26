@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 660 184" aria-hidden="true" fill="#10272d" stroke="#86e2d7" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="k416-steel" x2="0" y2="1">
+      <stop stop-color="#25474b"/><stop offset=".19" stop-color="#428183"/>
+      <stop offset=".36" stop-color="#23494e"/><stop offset=".65" stop-color="#16353b"/>
+      <stop offset=".88" stop-color="#0a1c22"/><stop offset="1" stop-color="#245357"/>
+    </linearGradient>
+    <linearGradient id="k416-case" x2=".07" y2="1">
+      <stop stop-color="#326268"/><stop offset=".22" stop-color="#1f454a"/>
+      <stop offset=".64" stop-color="#122d34"/><stop offset="1" stop-color="#091920"/>
+    </linearGradient>
+    <linearGradient id="k416-poly" x1="0" y1=".3" x2="1" y2=".48">
+      <stop stop-color="#0e232b"/><stop offset=".23" stop-color="#25474a"/>
+      <stop offset=".7" stop-color="#16363a"/><stop offset="1" stop-color="#0b1b21"/>
+    </linearGradient>
+    <pattern id="k416-rail" width="7" height="5" patternUnits="userSpaceOnUse">
+      <path d="M.6 4.8V.7h4.6v4.1" fill="#284e50" stroke="#7fc5be" stroke-width=".9"/>
+    </pattern>
+    <pattern id="k416-grain" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 5 5 0M0 0 5 5" stroke="#549591" stroke-width=".7" fill="none"/>
+    </pattern>
+    <pattern id="k416-ridges" width="4" height="20" patternUnits="userSpaceOnUse">
+      <path d="M1 0V20" stroke="#659d95" stroke-width="1.1"/>
+      <path d="M3 0V20" stroke="#0a1d22" stroke-width="1.4"/>
+    </pattern>
+    <g id="k416-screw" stroke-width="1">
+      <circle r="3.15" stroke="#72b5ac" fill="#091a22"/>
+      <path d="m-1.3 1 2.6-2" stroke="#a1dacc"/>
+    </g>
+    <g id="k416-cut" stroke-width=".95">
+      <rect x="0" y="0" width="22" height="6" rx="2.5" fill="#06141b" stroke="#5b9b94"/>
+      <path d="M2 1.5h17" stroke="#0e282c"/>
+    </g>
+    <g id="k416-vent" stroke-width=".85">
+      <path d="M0 0H13L9 5H-4Z" fill="#0a1a20" stroke="#679e9b"/>
+    </g>
+    <g id="k416-rib" fill="none">
+      <path d="M0 0Q5 37 23 57" stroke="#07191e" stroke-width="5"/>
+      <path d="M-2 0Q2 37 21 58M2 0Q7 35 25 56" stroke="#5c9e96" stroke-width="1.15"/>
+    </g>
+  </defs>
+  <!-- Telescoping buttstock -->
+  <path d="M74 50h109v18H74Z" fill="url(#k416-steel)"/>
+  <path d="M104 54h66m-49 9h50m-53 5h40l-5 6h-36Z" stroke="#659f9a" stroke-width="1"/>
+  <path d="M120 71h32" stroke="#091a20" stroke-width="2.5" stroke-dasharray="3 4"/>
+  <path d="M20 46h93l12 8v17l-11 7-12 1-7 7-15 3-44 34-12 1Zm18 40 2 22 31-23Z" fill="url(#k416-case)" fill-rule="evenodd"/>
+  <path d="M25 45h85l10 8v13l-3 4H27Z" fill="url(#k416-steel)" stroke="#7dbaae"/>
+  <path d="M32 49h72l7 5H33m-3 14h83M32 80h64l-9 5-11 1-40 29-6-42" fill="none" stroke="#58968f" stroke-width="1.2"/>
+  <path d="M39 74h48M49 57h61m-63 4h43" stroke="#427776" stroke-width="1"/>
+  <path d="M34 45h13v24H34Zm72 7h7v16h-7Z" fill="url(#k416-ridges)" stroke="#558e85" stroke-width="1"/>
+  <path d="M61 90h27l12-12h9L93 98H66Z" fill="url(#k416-poly)" stroke="#70aca4"/>
+  <path d="M69 94h20l10-10" fill="none" stroke="#57908c"/>
+  <rect x="99" y="71" width="17" height="5" rx="2" fill="#09171b" stroke="#568981"/>
+  <use xlink:href="#k416-screw" x="36" y="79"/>
+  <use xlink:href="#k416-screw" x="96" y="64"/>
+  <path d="M9 44h13l5 6 5 59 6 12-5 7H19l-5-5L8 60 6 49Z" fill="url(#k416-poly)"/>
+  <path d="M13 50h7l7 63 4 9h-9M24 49l5 57" fill="none" stroke="#68a09a" stroke-width="1"/>
+  <path d="m9 53 7 67" stroke="#84c1b8" stroke-dasharray="1 3" stroke-width="2.7"/>
+  <path d="M157 48h14l8-5h12v36h-11l-8-9h-15Z" fill="url(#k416-case)"/>
+  <path d="M157 48h11v23h-11Z" fill="url(#k416-ridges)" stroke="#78b8aa" stroke-width="1.1"/>
+  <path d="M171 48h4v23h-4Z" fill="url(#k416-poly)" stroke="#74aaa1"/>
+  <!-- Extended curved magazine -->
+  <path d="M270 92h49q4 42 30 67l-45 20q-28-37-34-87Z" fill="url(#k416-poly)"/>
+  <path d="M276 106l43-3 2 8-43 6Z" fill="#173437" stroke="#548c8a"/>
+  <path d="M279 110l38-3m-33 11 35-5" stroke="#629f98" stroke-width="1"/>
+  <use xlink:href="#k416-rib" x="282" y="114"/>
+  <use xlink:href="#k416-rib" transform="translate(291 113) scale(1 .96)"/>
+  <use xlink:href="#k416-rib" transform="translate(301 112) scale(1 .90)"/>
+  <use xlink:href="#k416-rib" transform="translate(311 111) scale(1 .85)"/>
+  <path d="m282 133 43-9m-35 28 45-13m-37 26 43-15" stroke-width="3" stroke="#102427" fill="none"/>
+  <path d="m282 133 43-9m-35 28 45-13m-37 26 43-15" stroke-width="1.05" stroke="#70aaa1" fill="none"/>
+  <path d="m297 171 47-18 8 8-50 19Z" fill="url(#k416-steel)"/>
+  <path d="m302 175 45-17" stroke="#558a87" stroke-width="1"/>
+  <!-- Controls and rear grip -->
+  <path d="M202 89h29v11l-8 11-8 38 3 8-4 4-36-7-2-6 19-41 1-9Z" fill="url(#k416-poly)"/>
+  <path d="M201 106l17 5-8 37-4 5-23-5Z" fill="url(#k416-grain)" stroke="#59948c" stroke-width="1.1"/>
+  <path d="m199 103 22 6m-42 41 32 7m-20-25 8-21m-11 30 12 3m-6-16 13 4" fill="none" stroke="#669e95" stroke-width="1.15"/>
+  <use xlink:href="#k416-screw" x="205" y="117"/>
+  <path d="M224 90h5v13q0 6 7 6h21l7-6V91h6v14l-10 9h-27q-9 0-9-9Z" fill="url(#k416-case)"/>
+  <path d="M240 92q8 7 1 14 13-4 6-14Z" fill="#285453" stroke-width="1.1"/>
+  <!-- Barrel with ported muzzle -->
+  <path d="M524 52h93v12h-93Z" fill="url(#k416-steel)"/>
+  <path d="M545 54h63m-62 7h60" stroke="#7ab3aa" stroke-width=".95"/>
+  <path d="M546 48h11v20h-11Zm53 2h12v16h-12Z" fill="url(#k416-steel)" stroke="#71b6ac"/>
+  <path d="M552 48v19m50-16v14m4-14v14" stroke="#4c8e88"/>
+  <path d="M610 48h10l4 3h28l2 3v9l-3 2h-28l-3 3h-10Z" fill="url(#k416-steel)"/>
+  <path d="M613 48h6v20h-6Z" fill="url(#k416-ridges)" stroke="#6aa19d"/>
+  <path d="M625 53h6v9h-6Zm9 0h6v9h-6Zm9 0h6v9h-6Z" fill="#071a1f" stroke="#5c918d" stroke-width="1"/>
+  <!-- Stubby grip and free-floating A8 handguard -->
+  <path d="M393 79h56v12l-10 6-8 31 2 6-4 5h-29l-4-4 3-6 5-30-4-5-7-3Z" fill="url(#k416-poly)"/>
+  <path d="M408 100h26l-7 29h-24Z" fill="url(#k416-grain)" stroke="#528e88" stroke-width="1"/>
+  <path d="M397 88h49m-41 8h32m-30 9h26m-27 6h25m-26 6h25m-27 6h26m-29 10h30m-30 3h27" stroke="#7bb3a7" fill="none" stroke-width="1.2"/>
+  <path d="M321 37h222l5 6v30l-9 9H321Z" fill="url(#k416-case)"/>
+  <path d="M327 40h215l3 4v8H327Z" fill="url(#k416-steel)" stroke="#80beb5" stroke-width="1"/>
+  <path d="M327 55h213v13H327Zm7 16h205l-5 8H334Z" fill="#183539" stroke="#58908e" stroke-width="1"/>
+  <path d="M336 41h201M340 51h192M341 69h195" stroke="#6ca29d" stroke-width=".95"/>
+  <use xlink:href="#k416-vent" x="351" y="44"/>
+  <use xlink:href="#k416-vent" x="371" y="44"/>
+  <use xlink:href="#k416-vent" x="391" y="44"/>
+  <use xlink:href="#k416-vent" x="411" y="44"/>
+  <use xlink:href="#k416-vent" x="431" y="44"/>
+  <use xlink:href="#k416-vent" x="451" y="44"/>
+  <use xlink:href="#k416-vent" x="471" y="44"/>
+  <use xlink:href="#k416-vent" x="491" y="44"/>
+  <use xlink:href="#k416-vent" x="511" y="44"/>
+  <use xlink:href="#k416-cut" x="348" y="58"/>
+  <use xlink:href="#k416-cut" x="375" y="58"/>
+  <use xlink:href="#k416-cut" x="402" y="58"/>
+  <use xlink:href="#k416-cut" x="429" y="58"/>
+  <use xlink:href="#k416-cut" x="456" y="58"/>
+  <use xlink:href="#k416-cut" x="483" y="58"/>
+  <use xlink:href="#k416-cut" x="510" y="58"/>
+  <path d="M348 75h183" stroke="#0a191e" stroke-dasharray="14 7" stroke-width="4"/>
+  <path d="M333 38h9v44h-9Zm205 2h6v35h-6Z" fill="url(#k416-poly)" stroke="#64a7a2" stroke-width="1.1"/>
+  <use xlink:href="#k416-screw" x="337" y="48"/>
+  <use xlink:href="#k416-screw" x="337" y="72"/>
+  <path d="M350 80h174v5H350Zm-162-49h348v5H188Z" stroke="#679d9c" fill="url(#k416-rail)" stroke-width=".9"/>
+  <path d="M523 32v-7h12l3 7h6v4h-28v-4Z" fill="url(#k416-steel)"/>
+  <path d="M530 26v4m4-4v4" stroke="#669c96" stroke-width="1"/>
+  <!-- Side-mounted light -->
+  <path d="M459 44h11l3-3h31l3 3h25v10h-72l-4-3v-4Z" fill="url(#k416-steel)" stroke="#80b7ad"/>
+  <path d="M521 41h18l4 3v10l-4 2h-18Z" fill="url(#k416-steel)"/>
+  <path d="M462 45v8m4-8v8m8-10v10m28-10v10m4-8v8m9-8v8m22-11v13m3-11v10m-61-8h18" stroke="#699e96" stroke-width="1"/>
+  <path d="M524 42h8v13h-8Z" fill="url(#k416-grain)" stroke="none"/>
+  <!-- Upper and lower -->
+  <path d="M178 51h9l8-14h133v38l-7 7v21l-54 7-5-15h-60l-6-5-9-1-8-12Z" fill="url(#k416-case)"/>
+  <path d="M179 49h14l6-12h121l6 6v18H195l-10 6h-6Z" fill="url(#k416-steel)" stroke="#77b6af"/>
+  <path d="M200 40h112m-117 6h124m-122 10h39m-42 10h127M200 86l6 4h54" stroke="#6fac9f" fill="none" stroke-width="1.05"/>
+  <path d="m172 43 3-4h34v6l-8 3h-29Z" fill="url(#k416-poly)"/>
+  <path d="M176 42h20" stroke="#6eaba3" stroke-dasharray="2 2" stroke-width="2"/>
+  <path d="M186 61l14-10 8 7-12 9Z" fill="url(#k416-steel)" stroke="#84b7aa"/>
+  <path d="M209 51h17l8-5h61l5 5h11v10H209Z" fill="#07171c" stroke="#558e89" stroke-width="1.1"/>
+  <path d="M245 48h48l5 5h9v5h-62Z" fill="url(#k416-steel)" stroke="#5a8e88"/>
+  <path d="M250 52h34m-34 3h17m46-7v14m4-16v17" stroke-width="1" stroke="#80b8ad"/>
+  <path d="M225 63h88v7h-88Z" fill="#183438" stroke="#539188" stroke-width="1"/>
+  <path d="M235 65h63m-51-2v6m38-6v6" stroke="#578580" stroke-width=".95"/>
+  <path d="M194 70h63l4 5h53v25l-45 6-5-15h-58l-12-6Z" fill="#102b32" stroke="#457c79" stroke-width="1"/>
+  <path d="M270 78h42l-2 18-37 5Z" fill="url(#k416-poly)" stroke="#448180" stroke-width="1"/>
+  <path d="M265 105l57-7v7l-55 7Z" fill="url(#k416-steel)" stroke="#79baaf"/>
+  <path d="M203 73h32m9 13h17m-45 1h16m45 6h28m-25-9h17" stroke="#5a9290" stroke-width="1"/>
+  <path d="M247 74h16l6 6-5 3h-13l-6-4Z" fill="url(#k416-steel)" stroke="#679d96" stroke-width="1"/>
+  <path d="m217 76 18 5-1 4-18-2Z" fill="url(#k416-steel)" stroke="#81baad" stroke-width="1"/>
+  <use xlink:href="#k416-screw" x="201" y="78"/>
+  <use xlink:href="#k416-screw" x="217" y="79"/>
+  <use xlink:href="#k416-screw" x="242" y="82"/>
+  <use xlink:href="#k416-screw" x="256" y="78"/>
+  <use xlink:href="#k416-screw" x="319" y="73"/>
+  <!-- Reflex assembly -->
+  <path d="M209 32l6-8h84l6 8v4h-96Zm12 0h20v-4h-17Zm37 0h36l-3-4h-33Z" fill-rule="evenodd" fill="url(#k416-case)" stroke="#83c1b3" stroke-width="1.1"/>
+  <path d="M224 20h65v5h-65Z" fill="url(#k416-rail)" stroke="#73b2a9" stroke-width="1"/>
+  <path d="M231 20v-4l9-6h14l5 4h8l7-10h10l3 16Z" fill="url(#k416-case)"/>
+  <path d="M270 15l6-9h5l2 9Z" fill="#478787" stroke="#a7edde" stroke-width="1"/>
+  <path d="M237 18h45m-39-5h8" stroke="#609f98" stroke-width="1"/>
+  <use xlink:href="#k416-screw" x="250" y="30"/>
+  <use xlink:href="#k416-screw" x="253" y="15"/>
+</svg>

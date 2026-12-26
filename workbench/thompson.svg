@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 660 184" aria-hidden="true" fill="#10272d" stroke="#86e2d7" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="th-steel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#224549"/>
+      <stop offset=".13" stop-color="#447e7d"/>
+      <stop offset=".23" stop-color="#356265"/>
+      <stop offset=".55" stop-color="#163237"/>
+      <stop offset=".9" stop-color="#0b1d25"/>
+      <stop offset="1" stop-color="#295356"/>
+    </linearGradient>
+    <linearGradient id="th-frame" x1="0" y1="0" x2=".1" y2="1">
+      <stop stop-color="#305b5e"/>
+      <stop offset=".25" stop-color="#1d4044"/>
+      <stop offset=".85" stop-color="#10282e"/>
+      <stop offset="1" stop-color="#091920"/>
+    </linearGradient>
+    <linearGradient id="th-grip" x1="0" y1=".35" x2="1" y2=".65">
+      <stop stop-color="#091b21"/>
+      <stop offset=".14" stop-color="#244446"/>
+      <stop offset=".65" stop-color="#1c3e42"/>
+      <stop offset=".87" stop-color="#122e34"/>
+      <stop offset="1" stop-color="#0b1d22"/>
+    </linearGradient>
+    <pattern id="th-slat" width="9" height="5" x="0" y="0" patternUnits="userSpaceOnUse">
+      <path d="M1 5V1H7V5" stroke="#83c5bc" stroke-width="1" fill="#25494b"/>
+    </pattern>
+    <pattern id="th-cooling" width="5" height="22" patternUnits="userSpaceOnUse">
+      <path d="M1 0v22" stroke="#68a099" stroke-width="1.2"/>
+      <path d="M3 0v22" stroke="#06181d" stroke-width="1.8"/>
+    </pattern>
+    <pattern id="th-diamond" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 0 5 5M5 0 0 5" fill="none" stroke="#639e96" stroke-width=".65"/>
+    </pattern>
+    <pattern id="th-hatch" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 5 5 0" stroke="#57958e" stroke-width=".9"/>
+    </pattern>
+    <g id="th-pin" stroke="#6eb8ae" stroke-width="1.1">
+      <circle r="3.25" fill="#0a1a20"/>
+      <path d="m-1 1 2-2"/>
+    </g>
+    <g id="th-vent">
+      <path d="M0 0h20l3 2-2 5H0l-2-2Z" fill="#06181e" stroke="#599995" stroke-width="1.1"/>
+      <path d="M1 2h18" stroke="#1e4247" stroke-width="1.1"/>
+    </g>
+    <g id="th-slot">
+      <path d="M0 0h10L5 7H-5Z" fill="#0b2026" stroke-width=".9" stroke="#679f9a"/>
+    </g>
+    <g id="th-flute" fill="none">
+      <path d="M0 0v68" stroke="#091a20" stroke-width="5.2"/>
+      <path d="M-2 0v68M2 0v68" stroke="#55938e" stroke-width=".95"/>
+    </g>
+  </defs>
+  <!-- Stock tube and adjustable open frame -->
+  <path d="M85 60h92l6 4v11H85Z" fill="url(#th-steel)"/>
+  <path d="M99 63h74m-56 9h50m-44 3v5h38l5-5Z" fill="#19333b" stroke="#77b4ae" stroke-width="1"/>
+  <path d="M127 77h33" stroke-width="2" stroke="#071a20" stroke-dasharray="2 5"/>
+  <path d="M13 56h40l13-5h51l13 10v15l-12 6H98l-34 24-9 12-32 16-9-2ZM36 84l-3 32 16-9 7-10 19-13Z" fill-rule="evenodd" fill="url(#th-frame)"/>
+  <path d="M26 59h101v8l-9 7H28l-5-3Z" fill="url(#th-steel)" stroke="#689e99"/>
+  <path d="M32 56h24l11-6h47l10 6Z" fill="#193539" stroke="#63a79f" stroke-width="1.1"/>
+  <path d="M32 63h78m-75 6h76m-84 5v44l6 4 19-10 10-10 27-20M35 79h61" stroke="#508d88" stroke-width="1.1" fill="none"/>
+  <path d="M70 94h28l12-13h-9l-7 5H79Z" fill="url(#th-grip)" stroke="#649794"/>
+  <path d="m95 88 4 1 5-6M28 127l20-10" stroke="#50807f"/>
+  <use xlink:href="#th-pin" x="98" y="78"/>
+  <use xlink:href="#th-pin" x="118" y="66"/>
+  <path d="M12 52h9l5 5v17l-3 8v38l5 9-2 7-14 3-5-5 2-21V69L7 57Z" fill="url(#th-grip)"/>
+  <path d="M11 59h6v71l-5 3M23 78h-4v42l4 9" stroke="#58928e" stroke-width="1" fill="none"/>
+  <path d="M9 63v63" stroke="#91c6bd" stroke-dasharray="1 4" stroke-width="2.7"/>
+  <path d="M161 58h17l6-6h12v36h-17l-5-7h-13Z" fill="url(#th-frame)"/>
+  <path d="M161 58h8v22h-8Zm15-3h6v29h-6Z" fill="url(#th-cooling)" stroke-width="1.1"/>
+  <path d="M163 60v18m20-15h7v13h-7" stroke="#79b9b5" stroke-width="1" fill="none"/>
+  <!-- Flat-sided stick magazine -->
+  <path d="M293 74h37v102h-37Z" fill="url(#th-grip)"/>
+  <path d="M296 90h31v80h-31Z" fill="#153438" stroke="#5a9593" stroke-width="1"/>
+  <path d="M298 97h19v71h-19Z" stroke="none" fill="url(#th-hatch)" opacity=".64"/>
+  <use xlink:href="#th-flute" x="301" y="98"/>
+  <use xlink:href="#th-flute" x="311" y="98"/>
+  <path d="M322 98v67" stroke="#508a86" stroke-width="5" stroke-dasharray="1 10"/>
+  <path d="M292 93h38v3h-38Zm-1 78h41v6l-2 2h-37l-2-2Z" fill="url(#th-steel)" stroke="#8ad5c8"/>
+  <path d="M295 175h33m-31-7h29M295 98v70" fill="none" stroke="#5a9b93" stroke-width=".9"/>
+  <!-- Pistol grip, guard and controls -->
+  <path d="M207 86h42l-7 12-10 8-11 28-3 14 1 8-11 5-29-8-3-5 13-22 12-25Z" fill="url(#th-grip)"/>
+  <path d="m206 104 20 6-13 34v8l-8 2-22-6 11-19Z" fill="url(#th-diamond)" stroke="#78a69e" stroke-width="1"/>
+  <path d="m205 99 24 7m-48 46 27 7 7-4m7-41-12 32m-20-3 11-24" stroke="#548983" stroke-width="1.1" fill="none"/>
+  <use xlink:href="#th-pin" x="206" y="125"/>
+  <path d="M237 90v11q2 12 16 12h15l10-4 6-9V89h-5v10l-6 7-6 2h-15q-10 0-10-8V90Z" fill="#153438" stroke="#80c1b7"/>
+  <path d="M253 91q11 6 2 14 14-5 7-15Z" fill="#315955" stroke="#81c1b5"/>
+  <path d="M279 83h9v19l-5 4-2-4 3-5V87Z" stroke="#589d95" stroke-width="1"/>
+  <!-- Exposed ribbed barrel and Echo can -->
+  <path d="M455 50h93v14h-93Z" fill="url(#th-steel)"/>
+  <path d="M465 47h47v20h-47Z" fill="url(#th-steel)"/>
+  <path d="M466 47h46v20h-46Z" fill="url(#th-cooling)" stroke="#5c9f9a" stroke-width="1"/>
+  <path d="M514 52h24m-25 8h26m-67-9h36" stroke="#a2e7dc" stroke-width=".85"/>
+  <path d="M520 46h9v20h-10Z" fill="url(#th-steel)"/>
+  <path d="M522 46v-9h4l2 9" fill="#143237" stroke="#72bab1"/>
+  <path d="M534 46h19l7 3v18l-7 3h-19Z" fill="url(#th-steel)"/>
+  <path d="M537 47v22m4-22v22m4-22v22m4-22v22" stroke="#599994" stroke-width="1"/>
+  <path d="M646 46h5l3 3v18l-3 3h-5Z" fill="url(#th-steel)"/>
+  <path d="M550 44h5l3-3h83l6 4v26l-6 4h-83l-3-3h-5Z" fill="url(#th-steel)"/>
+  <path d="M554 44v28m5-30v32m78-31v31m5-30v28m7-24v21M562 48h72m-71 19h71m-70 5h71" stroke="#7dc4bc" stroke-width="1"/>
+  <path d="M565 45h65m-57 7h51" stroke="#a6e8d8" stroke-width="1.1"/>
+  <path d="M566 57h64v6h-64Z" fill="#0b1f25" stroke="#528681" stroke-width=".9"/>
+  <path d="M570 60h56" stroke="#366466" stroke-width="2.2" stroke-dasharray="5 4"/>
+  <path d="M561 42h7v32h-7Zm67 0h7v32h-7Z" fill="url(#th-diamond)" stroke="#72a9a5" stroke-width=".95"/>
+  <!-- Advanced handguard and vertical grip -->
+  <path d="M378 78h61v12l-8 6-6 3-5 31 2 6-2 6h-32l-5-4 1-7 6-32-3-4-9-4Z" fill="url(#th-grip)"/>
+  <path d="M394 101h27l-6 30h-27Z" stroke="#65908c" stroke-width="1" fill="url(#th-diamond)"/>
+  <path d="M381 89h54m-44 7h35m-32 11h25m-26 6h25m-27 6h25m-27 6h26m-28 10h31m-31 4h31" fill="none" stroke="#6aa59e" stroke-width="1.25"/>
+  <path d="M344 39h125l5 5v30l-8 6H344Z" fill="url(#th-frame)"/>
+  <path d="M355 75h105v6H355Zm0 6h100v5H355Z" fill="url(#th-slat)" stroke="#71a8a3" stroke-width="1"/>
+  <path d="M354 35h108v5H354Z" fill="url(#th-slat)" stroke="#60a49c" stroke-width=".95"/>
+  <path d="M351 42h113l5 4v6H351Z" fill="url(#th-steel)" stroke="#72bfb6" stroke-width=".95"/>
+  <path d="M352 54h112v14l-6 5H352Z" fill="#193b40" stroke="#65a39f" stroke-width="1.1"/>
+  <use xlink:href="#th-vent" x="356" y="59"/>
+  <use xlink:href="#th-vent" x="384" y="59"/>
+  <use xlink:href="#th-vent" x="412" y="59"/>
+  <use xlink:href="#th-slot" x="451" y="59"/>
+  <path d="M352 48h102m-102 22h108m-108 5h106m11-21v16" fill="none" stroke="#7dbeb2" stroke-width="1"/>
+  <use xlink:href="#th-pin" x="468" y="61"/>
+  <path d="M388 39h17l7-3h28l3 3h13v11h-67l-4-3v-5Z" fill="url(#th-steel)" stroke="#88c1b7"/>
+  <path d="M393 41v7m4-7v7m40-11v12m5-9v9m10-9v9m-50-7h30" stroke="#60928e" stroke-width="1"/>
+  <path d="M444 39h6v11h-6Z" fill="url(#th-diamond)" stroke="none"/>
+  <!-- Straight receiver, ejection port and handle -->
+  <path d="M188 41h169v36h-13l-9 14h-47l-8 4h-76l-12-6V76h-5Z" fill="url(#th-frame)"/>
+  <path d="M189 42h167v26H189Z" fill="url(#th-steel)" stroke="#92d9cb"/>
+  <path d="M192 45h160m-155 4h78m-77 16h151m-151-4h76m38-16h26m-95 27h97" fill="none" stroke="#72b5ac" stroke-width="1.05"/>
+  <path d="M186 44h7v41h-7Zm162-3h8v35h-8Z" fill="url(#th-grip)" stroke="#74bfb4"/>
+  <path d="M197 53h103v7H197Z" fill="#071920" stroke="#58918b" stroke-width="1"/>
+  <path d="M208 55h64m-70 3h47" fill="none" stroke="#305a5c" stroke-width=".95"/>
+  <path d="M278 54h8l6-5h42l4 4v8h-60Z" fill="#0b1b22" stroke="#75b6ac" stroke-width="1.1"/>
+  <path d="M299 50h32l4 3v6h-36Z" fill="url(#th-steel)" stroke-width="1" stroke="#6f9e99"/>
+  <path d="M304 53h23m-23 3h14m23-6v11m3-11v11" stroke="#7baaa3" stroke-width="1"/>
+  <path d="M264 51h8l5 2v8l-5 2h-8l-4-3v-6Z" fill="url(#th-steel)" stroke="#8ed4c4"/>
+  <path d="M264 53v8m3-8v8m3-8v8" stroke="#376467" stroke-width="1.1"/>
+  <path d="M192 72h60l8 4h22l7-4h45l-4 14h-44l-8 5h-71l-15-6Z" fill="#112e35" stroke="#4e8784"/>
+  <path d="M196 75h31m-27 9h49m9-5h20m13-3h36m-32 8h31m-123 7h34" stroke="#5b988e" stroke-width="1.2"/>
+  <path d="M286 86h47v6h-47Z" fill="url(#th-steel)" stroke="#5fa89e"/>
+  <path d="M242 75h8l9 5v5h-15l-6-5Zm16 10h14l8-4 2 4-7 4h-17Z" fill="url(#th-steel)" stroke-width="1.1"/>
+  <use xlink:href="#th-pin" x="201" y="79"/>
+  <use xlink:href="#th-pin" x="232" y="80"/>
+  <use xlink:href="#th-pin" x="245" y="80"/>
+  <use xlink:href="#th-pin" x="277" y="84"/>
+  <use xlink:href="#th-pin" x="337" y="74"/>
+  <path d="M199 41v-7h7l2-5h4l3 10 6 2Z" fill="#305659" stroke="#87cabd"/>
+  <!-- Elevated reflex sight -->
+  <path d="M216 35h138v6H216Z" fill="url(#th-slat)" stroke="#70a6a0" stroke-width=".9"/>
+  <path d="M229 35l6-8h78l7 8-4 4h-84Zm10 0h21v-4h-18Zm39 0h32l-3-4h-29Z" fill-rule="evenodd" fill="url(#th-frame)" stroke="#9ad0c5" stroke-width="1.2"/>
+  <path d="M239 25h64v4h-64Z" fill="url(#th-slat)" stroke="#578482" stroke-width=".9"/>
+  <path d="M247 25v-6h5l4-5h15l4 4h8l7-12h10l3 19Z" fill="url(#th-frame)"/>
+  <path d="M286 19l7-10h4l2 10Z" fill="#488580" stroke="#a8ecdd" stroke-width="1"/>
+  <path d="M252 22h47m-39-6h9m8 4h5m13-10-4 7" fill="none" stroke="#71bfb2" stroke-width=".95"/>
+  <use xlink:href="#th-pin" x="269" y="34"/>
+  <use xlink:href="#th-pin" x="265" y="20"/>
+</svg>

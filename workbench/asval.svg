@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 660 184" aria-hidden="true" fill="#10272d" stroke="#86e2d7" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="av-tube" x2="0" y2="1">
+      <stop stop-color="#225057"/>
+      <stop offset=".16" stop-color="#42787a"/>
+      <stop offset=".25" stop-color="#2d5e61"/>
+      <stop offset=".45" stop-color="#19373d"/>
+      <stop offset=".86" stop-color="#0d2127"/>
+      <stop offset="1" stop-color="#254347"/>
+    </linearGradient>
+    <linearGradient id="av-metal" x2=".12" y2="1">
+      <stop stop-color="#28555a"/>
+      <stop offset=".14" stop-color="#183436"/>
+      <stop offset=".73" stop-color="#12292f"/>
+      <stop offset="1" stop-color="#0b1a21"/>
+    </linearGradient>
+    <linearGradient id="av-handle" x2="1" y2=".14">
+      <stop stop-color="#11262d"/>
+      <stop offset=".49" stop-color="#24484a"/>
+      <stop offset=".78" stop-color="#1b373b"/>
+      <stop offset="1" stop-color="#0a1920"/>
+    </linearGradient>
+    <pattern id="av-hatch" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 5 5 0" fill="none" stroke="#468783" stroke-width=".8"/>
+    </pattern>
+    <pattern id="av-knurl" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 6 6 0M0 0 6 6" fill="none" stroke="#518d88" stroke-width=".68"/>
+    </pattern>
+    <pattern id="av-rail" width="9" height="7" patternUnits="userSpaceOnUse">
+      <path d="M1 0H7V5H1Z" fill="#1e4046" stroke="#8ad9cc" stroke-width=".95"/>
+    </pattern>
+    <g id="av-pin" stroke-width="1">
+      <circle r="3.1" fill="#08191e" stroke="#6caaa4"/>
+      <path d="m-1.1 1.1 2.2-2.2" stroke="#9dded5"/>
+    </g>
+    <g id="av-groove" fill="#091b22" stroke="#5b9995" stroke-width=".9">
+      <path d="M0 0h9l-3 8h-9Z"/>
+    </g>
+    <g id="av-rib" fill="none">
+      <path d="M0 0q8 42 36 69" stroke="#07171e" stroke-width="5.5"/>
+      <path d="M-2 0q8 43 36 70" stroke="#4c928d" stroke-width="1.2"/>
+      <path d="M2 0q8 41 36 68" stroke="#75b8ac" stroke-width="1.1"/>
+    </g>
+  </defs>
+  <!-- Stock -->
+  <path d="M21 55h143l29-6v17H23Z" fill="url(#av-tube)"/>
+  <path d="M16 130 174 75l7-6h17v14h-15L25 140l-8-2Z" fill="#123036"/>
+  <path d="M24 133 177 79l8-5h10M25 58h136l22-4" fill="none" stroke="#58a39d" stroke-width="1.8"/>
+  <path d="m24 137 149-53M157 64H39" stroke="#387377" fill="none"/>
+  <path d="M28 65h7l14 54-10 4Z" fill="url(#av-metal)" stroke="#65b8b0"/>
+  <path d="m161 55 10 12v13l-13 5-7-19h-6v-8Z" fill="#163136" stroke="#6fa9a5"/>
+  <path d="M39 53h78l12 4v9l-5 3H37l-3-2V56Z" fill="url(#av-tube)" stroke="#80c6bd"/>
+  <path d="M41 54v14m4-14v14m74-13v13m5-12v12M50 58h62" fill="none" stroke="#508987" stroke-width="1"/>
+  <path d="m11 49 12 1 5 4 2 10-6 10-3 48 8 5v12l-7 4H10l-4-5 4-76-2-9Z" fill="url(#av-handle)"/>
+  <path d="m9 57 6 1-5 80M25 70l-6 1-2 31m3 25 5 4v6h-8" fill="none" stroke="#528987"/>
+  <path d="m11 62-4 71" stroke-width="4" stroke="#6eaaa7" stroke-dasharray="1 4"/>
+  <use xlink:href="#av-pin" x="21" y="59"/>
+  <use xlink:href="#av-pin" x="20" y="135"/>
+  <path d="M180 54h18v34h-17l-4-5V60Z" fill="url(#av-handle)"/>
+  <path d="M181 60h14m-14 5h14m-14 12h14m-14 6h14" stroke="#498787"/>
+  <path d="M188 50h8v40h-8Z" fill="url(#av-handle)"/>
+  <!-- Magazine -->
+  <path d="M289 88h46q7 38 43 64l1 5-48 21-4-2q-32-33-38-88Z" fill="url(#av-handle)"/>
+  <path d="M291 96h44q2 8 5 12l-45 8Z" fill="#0b1d22" stroke="#478686"/>
+  <path d="m299 110 37-6m-35 11 39-7" stroke="#64a8a0" stroke-width="1"/>
+  <path d="M293 100q9 45 36 72l4-3q-27-29-34-68Z" fill="#132f36" stroke="#467878"/>
+  <use xlink:href="#av-rib" x="302" y="101"/>
+  <use xlink:href="#av-rib" transform="translate(313 99) scale(.97 .944)"/>
+  <use xlink:href="#av-rib" transform="translate(324 97) scale(.97 .9)"/>
+  <path d="M332 96q8 32 39 57m-10-7-13 6m-2-24-8 4m-13 29 35-16" fill="none" stroke="#4e8683" stroke-width="1"/>
+  <path d="m323 172 52-23 7 8-53 23Z" fill="url(#av-metal)"/>
+  <path d="m328 175 49-22" stroke="#477e7b" stroke-width="1"/>
+  <!-- Pistol grip and trigger guard -->
+  <path d="M205 90h33l-5 14-9 10-11 37 3 7-6 5-36-6-2-5 14-33q7-13 19-19Z" fill="url(#av-handle)"/>
+  <path d="m192 119 12-10 18 5-12 35-4 6-25-5Z" fill="url(#av-knurl)" stroke="#5a9c98" stroke-width="1"/>
+  <path d="m177 151 33 6m-21-36 14-17 22 6m-36 27 18 4m-15-13 18 4m-25 14 18 4" fill="none" stroke="#5ba19a" stroke-width="1.3"/>
+  <path d="M233 92v15l4 3h31l8-7V92h5v14l-11 9h-37l-5-5V92Z" fill="#143039" stroke="#70bbb2"/>
+  <path d="M248 93q9 7 0 14 14-4 8-14Z" fill="#265759" stroke="#8cd3c5" stroke-width="1.1"/>
+  <path d="m274 100 5 1 6 11h-5Z" stroke="#6ca7a1"/>
+  <!-- Integral suppressor -->
+  <path d="M636 51h13l5 3v15l-5 3h-13Z" fill="url(#av-tube)"/>
+  <path d="M459 47h182l4 3v23l-4 3H459Z" fill="url(#av-tube)"/>
+  <path d="M475 51h165m-159 7h148m-156 13h168" fill="none" stroke="#83cec2" stroke-width=".9" opacity=".75"/>
+  <path d="M480 74h158M481 67h153m-152-4h159" stroke="#0c1d21" stroke-width="1.1"/>
+  <path d="M487 53h72m5 0h26m6 0h16" stroke="#acf2e3" stroke-width="1.3"/>
+  <path d="M465 46h11v31h-11Zm150 0h10v30h-10Zm22 1h5v29h-5Z" fill="url(#av-tube)" stroke="#84bcb8"/>
+  <path d="M470 47v29m149-29v28m4-27v27m7-27v27m18-22v17m3-16v15" stroke="#407b7d" stroke-width="1.4"/>
+  <path d="m594 46 14-6 5-14h9l3 20Zm15-2h12l-2-12h-3l-2 9Z" fill="#17373c" fill-rule="evenodd"/>
+  <path d="M612 26v-4h10v4m-6 0v-4" fill="#20484c" stroke="#74c6bb"/>
+  <path d="M479 47v29m4-29v29m8-28v27m102-27v27" stroke="#599894" stroke-width="1"/>
+  <path d="M492 63h93" stroke="#3e7170" stroke-width=".8" stroke-dasharray="7 4 2 4"/>
+  <!-- Forward rail and handguard -->
+  <path d="M384 93h61v8h-61Z" fill="#183436"/>
+  <path d="M391 98h49l-2 7-6 3-2 34 3 7-3 4h-24l-4-4 1-7-4-32-8-5Z" fill="url(#av-handle)"/>
+  <path d="M405 111h24l-3 29h-19Z" fill="url(#av-hatch)" stroke="#366b68"/>
+  <path d="M404 115h25m-24 5h23m-22 5h22m-22 5h22m-21 5h20m-20 5h20m-23 7h27m-29-39h31" stroke="#71aaa1" stroke-width="1.1"/>
+  <path d="M392 102h47m-32 49h22" stroke="#487f7b"/>
+  <path d="M343 44h33l8 4h57l7-4h13l5 4v36l-8 7H345Z" fill="url(#av-metal)"/>
+  <path d="M362 47h15l6 4h72v10h-90Z" fill="url(#av-tube)" stroke="#74bab1"/>
+  <path d="M359 44h89v5h-89Z" fill="url(#av-rail)" stroke="#54928e" stroke-width=".8"/>
+  <path d="M360 86h94l-2 8h-92Z" fill="#0d232a" stroke="#75b7af"/>
+  <path d="M363 91h86v5h-86Z" fill="url(#av-rail)" stroke="#6ba49d" stroke-width=".8"/>
+  <path d="m348 60 13 1 7 5h93l2 2v12l-5 7h-93l-8-5h-9Z" fill="#1d4246" stroke="#72b8b0"/>
+  <path d="M364 68h88l-3 14h-81Z" fill="#133038" stroke="#417773"/>
+  <use xlink:href="#av-groove" x="375" y="71"/>
+  <use xlink:href="#av-groove" x="390" y="71"/>
+  <use xlink:href="#av-groove" x="405" y="71"/>
+  <use xlink:href="#av-groove" x="420" y="71"/>
+  <use xlink:href="#av-groove" x="435" y="71"/>
+  <path d="M361 65v17m92-14v14m-85 3h78m-68-26h59M460 48v15" stroke="#7db8ae" stroke-width="1"/>
+  <use xlink:href="#av-pin" x="354" y="73"/>
+  <use xlink:href="#av-pin" x="458" y="75"/>
+  <path d="m382 51 4-7h34l6 7h21v8h-63Z" fill="#123037" stroke="#79beb2"/>
+  <path d="M398 43h47l4-3h21v17h-21l-4-3h-47l-4-2v-7Z" fill="url(#av-tube)"/>
+  <path d="M405 43v11m6-11v11m25-11v11m6-11v11m7-13v15m4-15v15m13-15v15m-51-9h18" stroke="#52918d" stroke-width="1.1"/>
+  <path d="M457 41h6v15h-6Z" fill="url(#av-knurl)" stroke="none"/>
+  <!-- Receiver and controls -->
+  <path d="M193 56h10l5-7 16-5h113l9 5h10v40l-6 5h-58l-7 4h-71l-6-5h-13Z" fill="url(#av-metal)"/>
+  <path d="m199 60 12-10 14-4h109l11 5h8v14H200Z" fill="url(#av-tube)" stroke="#71afa7"/>
+  <path d="M203 62h145m-135-9h53m-42-4h99" fill="none" stroke="#83cabb" stroke-width="1"/>
+  <path d="M206 71h24l5-3h40l6 2h37l6-3h22v20h-57l-10 5h-69l-4-4Z" fill="#162f34" stroke="#508989" stroke-width="1"/>
+  <path d="m290 89 6-5h38l5 5-4 3h-45Z" fill="#092028" stroke="#4c8885" stroke-width="1"/>
+  <path d="M197 61v29h8V58m3 33h61m-62-16h16m22 14h28m-69-24h13m6 0h35m32 30h47" fill="none" stroke="#65aaa0" stroke-width=".95"/>
+  <path d="M264 56h54l7 2h15v11h-77Z" fill="#09171c" stroke="#58938e" stroke-width="1"/>
+  <path d="M279 57h39l4 2h15v7h-58Z" fill="url(#av-tube)" stroke="#6ea099" stroke-width=".9"/>
+  <path d="M277 59h13v5h-4v5h-13v-8Z" fill="#234245" stroke="#9fded0"/>
+  <path d="M292 61h22m13 1h7m-86-12v10m5-10v10m5-10v10" stroke="#528a85" stroke-width="1"/>
+  <path d="m222 79 9-6h31l7-3 38 4v5h-41l-8 4h-32Z" fill="url(#av-metal)" stroke="#73afa7" stroke-width="1.1"/>
+  <path d="M237 76h25l6-3 33 3m-64 4h17m67-8h19m-45 9h26" fill="none" stroke="#467f7b"/>
+  <path d="M196 75h6v6h-6Zm150-27h7v43h-7Z" fill="url(#av-handle)" stroke="#699a96"/>
+  <use xlink:href="#av-pin" x="213" y="83"/>
+  <use xlink:href="#av-pin" x="231" y="78"/>
+  <use xlink:href="#av-pin" x="259" y="87"/>
+  <use xlink:href="#av-pin" x="281" y="84"/>
+  <use xlink:href="#av-pin" x="333" y="78"/>
+  <path d="m337 44 9-9 6 1 3 7h9v5h-27Z" fill="url(#av-metal)"/>
+  <!-- Raised optic -->
+  <path d="M224 44h109v-4H224Z" fill="url(#av-rail)" stroke="#78b0a8" stroke-width="1"/>
+  <path d="m233 44 7-11h71l7 10-4 4h-80Zm13-5 1 3h18v-5h-16Zm32-2v5h27l-3-5Z" fill="#1e4249" fill-rule="evenodd" stroke="#82c2b8" stroke-width="1"/>
+  <path d="M242 33h65v-5h-65Z" fill="url(#av-rail)" stroke="#6fa8a0" stroke-width="1"/>
+  <path d="M248 28v-6h7l2-4h15l7 3h4l6-15h10l4 21Z" fill="url(#av-metal)"/>
+  <path d="m286 21 6-12h4l3 12Z" fill="#468987" stroke="#a3f0da" stroke-width="1"/>
+  <path d="M249 24h50m-40-5v4m13-4v4m6-1v4m-30 9h57m-77 6h6" fill="none" stroke="#5a9c98" stroke-width="1"/>
+  <use xlink:href="#av-pin" x="272" y="40"/>
+  <use xlink:href="#av-pin" x="268" y="22"/>
+</svg>

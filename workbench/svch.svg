@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 660 184" aria-hidden="true" fill="#10272d" stroke="#86e2d7" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="svch-tube" x2="0" y2="1">
+      <stop stop-color="#25484d"/><stop offset=".16" stop-color="#477d7f"/>
+      <stop offset=".29" stop-color="#306465"/><stop offset=".58" stop-color="#17393f"/>
+      <stop offset=".86" stop-color="#0d2127"/><stop offset="1" stop-color="#285655"/>
+    </linearGradient>
+    <linearGradient id="svch-frame" x2=".05" y2="1">
+      <stop stop-color="#326368"/><stop offset=".25" stop-color="#1c3c43"/>
+      <stop offset=".69" stop-color="#133036"/><stop offset="1" stop-color="#0d1c21"/>
+    </linearGradient>
+    <linearGradient id="svch-face" x1="0" y1=".25" x2="1" y2=".55">
+      <stop stop-color="#0a1a20"/><stop offset=".15" stop-color="#1b444a"/>
+      <stop offset=".6" stop-color="#23494b"/><stop offset=".9" stop-color="#102b32"/>
+      <stop offset="1" stop-color="#08181e"/>
+    </linearGradient>
+    <pattern id="svch-rail" width="7" height="5" patternUnits="userSpaceOnUse">
+      <path d="M.5 5V.5h4.8V5" fill="#23494c" stroke="#7dc7bc" stroke-width=".95"/>
+    </pattern>
+    <pattern id="svch-weave" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 6 6 0M0 0 6 6" stroke="#4e8883" stroke-width=".8" fill="none"/>
+    </pattern>
+    <pattern id="svch-ridges" width="4" height="20" patternUnits="userSpaceOnUse">
+      <path d="M.5 0v20" stroke="#7eb2aa" stroke-width="1"/>
+      <path d="M2.5 0v20" stroke="#0a1a20" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="svch-cuts" width="17" height="12" x="0" y="0" patternUnits="userSpaceOnUse">
+      <path d="M5 .5h11L11 10H0Z" fill="#071920" stroke="#57908f" stroke-width=".95"/>
+    </pattern>
+    <g id="svch-bolt" stroke="#75b7ab" stroke-width="1.05">
+      <circle r="3.2" fill="#091a21"/>
+      <path d="M-1.2 0h2.4M0-1.3v2.6"/>
+    </g>
+    <g id="svch-inset">
+      <path d="M0 0h25l-3 6H-3Z" fill="#08181d" stroke="#5b9992" stroke-width="1"/>
+      <path d="M1 1.5h20" stroke="#18363a" stroke-width="1"/>
+    </g>
+    <g id="svch-magcell">
+      <path d="M0 0h18l-1 12H0Z" fill="#10282e" stroke="#5e9f97" stroke-width="1.15"/>
+      <path d="M2 2h14l-1 8" fill="none" stroke="#070f18" stroke-width="2.2"/>
+    </g>
+    <g id="svch-magrow">
+      <use xlink:href="#svch-magcell"/>
+      <use xlink:href="#svch-magcell" x="21"/>
+      <use xlink:href="#svch-magcell" x="42"/>
+    </g>
+  </defs>
+  <!-- Twin-beam adjustable stock and raised cheek rest -->
+  <path d="M22 60h132l5-4h20v25h-32l-23 15-72 20-8 8H25Zm38 18v24l55-18 4-6Z" fill="url(#svch-frame)" fill-rule="evenodd"/>
+  <path d="M49 62h108v10H49Z" fill="url(#svch-tube)" stroke="#75b8b0"/>
+  <path d="M138 66H61m-5 10h72l-7 12-65 21v-8m-8 12 80-25 11-10h11" stroke="#599a95" stroke-width="1.2" fill="none"/>
+  <path d="M94 67h41" stroke="#12282e" stroke-width="3" stroke-dasharray="3 4"/>
+  <path d="M34 54h22v55l-9 11H32Z" fill="url(#svch-face)" stroke="#75aca3"/>
+  <path d="M39 65h11v38l-5 7h-6Z" fill="#0d1a1e" stroke="#4e8984"/>
+  <path d="M43 66v39" stroke="#67a19c" stroke-width="1.5" stroke-dasharray="1 4"/>
+  <path d="M60 48h10v14H60Zm49 0h10v14h-10Z" fill="url(#svch-face)" stroke="#75aca3"/>
+  <path d="M39 53v-8l9-9h76l11 7 1 9-8 3H45Z" fill="url(#svch-tube)"/>
+  <path d="M43 46h88m-80-7h71m-76 11h84m-65 5v6m50-6v6" fill="none" stroke="#7fbaae" stroke-width="1"/>
+  <path d="M101 79h22l-7 9-15 4-8-6Z" fill="url(#svch-tube)" stroke="#6b9b95"/>
+  <use xlink:href="#svch-bolt" x="109" y="84"/>
+  <use xlink:href="#svch-bolt" x="52" y="58"/>
+  <use xlink:href="#svch-bolt" x="48" y="111"/>
+  <path d="M22 57h12v67H22Z" fill="url(#svch-ridges)" stroke="#639c92"/>
+  <path d="M11 51h10l5 7v66l-7 7-10-2-3-6 3-24V67L7 57Z" fill="url(#svch-face)"/>
+  <path d="M20 57v65l-7 4M14 57l2 61" fill="none" stroke="#5b9790" stroke-width="1.2"/>
+  <path d="M9 62v57" stroke="#81cabe" stroke-dasharray="1 3" stroke-width="3.2"/>
+  <path d="M146 59h9l7-10h18v44h-18l-6-9h-10Z" fill="url(#svch-frame)"/>
+  <path d="M151 63v15h6l8 9h8V55h-8l-6 8Z" fill="url(#svch-face)" stroke="#61a298" stroke-width="1.1"/>
+  <path d="M166 49h8v44h-8Z" fill="url(#svch-face)"/>
+  <path d="M166 54h8m-8 5h8m-8 9h8m-8 9h8m-8 10h8" stroke="#599793"/>
+  <!-- Long box magazine with cross ribs -->
+  <path d="M274 92h78l2 27 8 35-73 12-7-23Z" fill="url(#svch-face)"/>
+  <path d="M278 100h74l1 10-73 3Zm4 17 71-5m-67 23 70-8m-67 24 70-11" fill="none" stroke="#61a09a" stroke-width="1.3"/>
+  <use xlink:href="#svch-magrow" transform="translate(286 105) skewY(-3) skewX(6)"/>
+  <use xlink:href="#svch-magrow" transform="translate(288 121) skewY(-5) skewX(8)"/>
+  <use xlink:href="#svch-magrow" transform="translate(291 137) skewY(-7) skewX(11)"/>
+  <path d="M282 109l5 31 5 15 65-9-6-28-2-16m-53 53 59-8" stroke="#659c94" stroke-width="1" fill="none"/>
+  <path d="m286 158 75-11 4 9-76 12Z" fill="url(#svch-tube)" stroke="#7ec5b9"/>
+  <path d="m292 162 67-10" stroke="#446f6c" stroke-width="1"/>
+  <path d="M302 166l10 10 19 3 20-5 4-15-6 1-3 10-16 4-15-3-6-6Z" fill="url(#svch-frame)" stroke="#76b4aa" stroke-width="1.2"/>
+  <!-- Trigger group and swept grip -->
+  <path d="M192 93h38l-4 12-9 9-6 24-2 16 4 5-4 6-35-6-2-7 12-29 8-19Z" fill="url(#svch-face)"/>
+  <path d="M196 111l18 5-9 39-21-3-3-4Z" fill="url(#svch-weave)" stroke="#4f9088"/>
+  <path d="m195 108 21 5m-34 38 25 7m-32-3 33 6m-20-18 16 4m-12-14 15 4" stroke="#78ada2" stroke-width="1.15" fill="none"/>
+  <use xlink:href="#svch-bolt" x="203" y="123"/>
+  <path d="M222 94h6v12l9 6h15l10-6V94h7v14l-15 9h-20l-12-8Z" fill="url(#svch-frame)" stroke="#76b8ae"/>
+  <path d="M241 95q10 6 1 13 14-4 6-13Z" fill="#245357" stroke="#8ed3c6" stroke-width="1.2"/>
+  <path d="M267 100h6l-5 15h-4Z" fill="url(#svch-tube)" stroke-width="1.2"/>
+  <!-- Exposed long tube and muzzle -->
+  <path d="M474 55h137v12H474Z" fill="url(#svch-tube)"/>
+  <path d="M492 57h109m-108 7h109" stroke="#78b2a9" stroke-width=".95"/>
+  <path d="M477 49h50v7h-50Z" fill="url(#svch-tube)" stroke="#72b4ad" stroke-width="1.2"/>
+  <path d="M506 49l5-7h10l6 11v19h-16l-4-6Z" fill="url(#svch-frame)"/>
+  <path d="M511 47h10l3 6m-13 3h15m-15 9h15m-10-20v19" stroke="#568b84" fill="none" stroke-width="1.2"/>
+  <path d="M537 54h9v14h-9Zm48-1h7v16h-7Z" fill="url(#svch-tube)" stroke="#6fbbb2"/>
+  <path d="M600 52h11l5-3h32l6 4v16l-5 4h-33l-5-3h-11Z" fill="url(#svch-tube)"/>
+  <path d="M603 53h7v16h-7Zm12-3h6v22h-6Z" fill="url(#svch-ridges)" stroke="#5d9690" stroke-width=".8"/>
+  <path d="M628 53h7l-4 15h-7Zm13 0h7l-4 15h-7Z" fill="#091a20" stroke="#5d9990" stroke-width="1.1"/>
+  <path d="M625 51h23m-25 19h24m4-16v13" stroke="#76b9ae" stroke-width="1"/>
+  <!-- Integrated handguard with tapered stop -->
+  <path d="M354 44h132l6 4v29l-13 10H348Z" fill="url(#svch-frame)"/>
+  <path d="M366 48h119l3 3v9H365Z" fill="url(#svch-tube)" stroke="#75aaa5" stroke-width="1"/>
+  <path d="M364 61h123v13H364Z" fill="url(#svch-cuts)" stroke="#478683" stroke-width=".95"/>
+  <path d="M367 77h114l-6 7H367Z" fill="#112c31" stroke="#4a8481" stroke-width=".9"/>
+  <path d="M369 81h99" stroke="#0a181c" stroke-dasharray="15 6" stroke-width="3"/>
+  <use xlink:href="#svch-inset" x="374" y="51"/>
+  <use xlink:href="#svch-inset" x="404" y="51"/>
+  <use xlink:href="#svch-inset" x="434" y="51"/>
+  <path d="M364 85h109v5H364Z" fill="url(#svch-rail)" stroke="#70aea6" stroke-width="1"/>
+  <path d="M380 90h68v6h-7l-12 19-7-1-5-12-26-3-11-5Z" fill="url(#svch-face)"/>
+  <path d="M390 94h47l-10 15-6-11h-25Zm45 6-8 12" fill="none" stroke="#5c938c" stroke-width="1"/>
+  <use xlink:href="#svch-bolt" x="403" y="95"/>
+  <path d="M426 47h55l4-3h14l4 3v12l-3 2h-16l-4-3h-54l-3-3v-5Z" fill="url(#svch-tube)"/>
+  <path d="M430 47v10m6-10v10m34-10v10m5-10v10m8-11v13m13-14v15m4-13v11m-60-8h26" stroke="#71aaa3" stroke-width="1.05"/>
+  <path d="M485 45h8v15h-8Z" fill="url(#svch-weave)" stroke="none"/>
+  <!-- Straight top spine, lower chassis and bolt -->
+  <path d="M176 50l11-7h178v43l-9 4-3 11-82 6-7-8h-67l-7-7h-14Z" fill="url(#svch-frame)"/>
+  <path d="M178 48l11-5h175v26H178Z" fill="url(#svch-tube)" stroke="#80bcb1"/>
+  <path d="M181 50h176m-168-4h172m-178 19h177m-181 7h179m-171 5h54" stroke="#6aa59f" stroke-width="1.05" fill="none"/>
+  <path d="M192 54h85l5-2h59l7 4v7H192Z" fill="#081b21" stroke="#5c9591" stroke-width="1.1"/>
+  <path d="M286 54h54l4 3v4h-58Z" fill="url(#svch-tube)" stroke="#78b6b2" stroke-width="1"/>
+  <path d="M194 58h74m23-1h37m25-3v8m4-8v8" stroke="#548781" stroke-width=".95"/>
+  <path d="M252 58h28v8h-23Z" fill="url(#svch-tube)"/>
+  <path d="M245 58h16v10h-16l-4-3v-4Z" fill="url(#svch-ridges)" stroke-width="1.2"/>
+  <path d="M183 75h36l6 5h33l6-5h88l-5 21-75 5-6-7h-67l-8-6h-8Z" fill="#153338" stroke="#56938e" stroke-width="1"/>
+  <path d="M274 79h68l-3 13-60 5-5-5Z" fill="url(#svch-face)" stroke="#548f8b" stroke-width="1.1"/>
+  <path d="M281 82h49m-50 10 52-4m-47-1h25m-101 5h46m-37-8h30" fill="none" stroke="#508884" stroke-width=".95"/>
+  <path d="M271 102l81-7v7l-80 7Z" fill="url(#svch-tube)" stroke="#80b9af"/>
+  <path d="M195 88l18-8 5 3-17 9Z" fill="url(#svch-tube)" stroke="#70afa0" stroke-width="1"/>
+  <path d="M181 46h7v40h-7Zm174-3h9v44h-9Z" fill="url(#svch-face)" stroke="#7ab6af" stroke-width="1.25"/>
+  <use xlink:href="#svch-bolt" x="196" y="81"/>
+  <use xlink:href="#svch-bolt" x="214" y="83"/>
+  <use xlink:href="#svch-bolt" x="254" y="87"/>
+  <use xlink:href="#svch-bolt" x="270" y="83"/>
+  <use xlink:href="#svch-bolt" x="359" y="52"/>
+  <use xlink:href="#svch-bolt" x="359" y="77"/>
+  <path d="M186 40h298v5H186Z" fill="url(#svch-rail)" stroke="#79bfb4" stroke-width=".95"/>
+  <path d="M188 39v-6l8-3h9l8 10Z" fill="url(#svch-tube)" stroke="#75b6ad"/>
+  <path d="M468 39l7-7h8v8Z" fill="url(#svch-tube)" stroke="#75b6ad"/>
+  <!-- Raised reflex sight -->
+  <path d="M232 40l7-10h89l9 10-2 3H230Zm12-2h23v-5h-20Zm39 0h43l-3-5h-40Z" fill-rule="evenodd" fill="url(#svch-frame)" stroke="#86ccbe" stroke-width="1.1"/>
+  <path d="M245 25h73v5h-73Z" fill="url(#svch-rail)" stroke="#72b8ab" stroke-width=".95"/>
+  <path d="M253 25v-6h6l5-5h16l5 4h8l7-13h11l3 20Z" fill="url(#svch-frame)"/>
+  <path d="m297 18 6-10h5l2 10Z" fill="#4b8c87" stroke="#a1e8d9" stroke-width=".95"/>
+  <path d="M258 22h51m-43-6h9m8 5h5" stroke="#63978e" stroke-width=".95"/>
+  <use xlink:href="#svch-bolt" x="275" y="36"/>
+  <use xlink:href="#svch-bolt" x="274" y="19"/>
+</svg>

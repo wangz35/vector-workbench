@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 660 184" aria-hidden="true" fill="#10272d" stroke="#86e2d7" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="tenglong-alloy" x2="0" y2="1">
+      <stop stop-color="#204440"/><stop offset=".16" stop-color="#488984"/>
+      <stop offset=".3" stop-color="#315e64"/><stop offset=".53" stop-color="#193b42"/>
+      <stop offset=".86" stop-color="#091d24"/><stop offset="1" stop-color="#2a595a"/>
+    </linearGradient>
+    <linearGradient id="tenglong-side" x2=".06" y2="1">
+      <stop stop-color="#326269"/><stop offset=".34" stop-color="#20484c"/>
+      <stop offset=".72" stop-color="#132d34"/><stop offset="1" stop-color="#0a1b22"/>
+    </linearGradient>
+    <linearGradient id="tenglong-mold" x1="0" y1=".2" x2="1" y2=".52">
+      <stop stop-color="#0a1b21"/><stop offset=".17" stop-color="#224247"/>
+      <stop offset=".6" stop-color="#18363d"/><stop offset="1" stop-color="#0a1d24"/>
+    </linearGradient>
+    <pattern id="tenglong-track" width="6.6" height="5" patternUnits="userSpaceOnUse">
+      <path d="M.7 5V.5h4.4V5" stroke-width=".95" stroke="#78bdb1" fill="#234b4c"/>
+    </pattern>
+    <pattern id="tenglong-check" width="5.5" height="5.5" patternUnits="userSpaceOnUse">
+      <path d="M0 0 5.5 5.5M0 5.5 5.5 0" stroke="#4e8b86" stroke-width=".75"/>
+    </pattern>
+    <pattern id="tenglong-flute" width="4" height="14" patternUnits="userSpaceOnUse">
+      <path d="M1 0v14" stroke="#588f89"/><path d="M3 0v14" stroke="#081a21"/>
+    </pattern>
+    <g id="tenglong-pin" stroke-width="1">
+      <circle r="3" stroke="#7ab6b1" fill="#06171e"/>
+      <path d="m-1.2 1 2.4-2" stroke="#93d4c6"/>
+    </g>
+    <g id="tenglong-port" stroke-width="1">
+      <path d="M0 0h11l-6 9H-6Z" stroke="#66a49c" fill="#07181f"/>
+      <path d="M1 1.8h6.5" stroke="#19393e"/>
+    </g>
+    <g id="tenglong-slot" stroke-width="1">
+      <path d="M0 0h20l2 2v3l-2 2H0l-2-2V2Z" stroke="#679c96" fill="#081820"/>
+      <path d="M1 5.3h18" stroke="#234b50"/>
+    </g>
+    <g id="tenglong-rib" fill="none">
+      <path d="M0 0Q7 39 35 61" stroke="#07181f" stroke-width="6"/>
+      <path d="M-2 1Q4 39 33 62M2 0Q9 38 37 60" stroke="#65a49d" stroke-width="1.1"/>
+    </g>
+  </defs>
+  <!-- Stepped comb and sliding stock -->
+  <path d="M77 47h96v25H77Z" fill="url(#tenglong-alloy)"/>
+  <path d="M94 51h59m-47 12h50m-47 6h45" fill="none" stroke="#67a6a1" stroke-width="1"/>
+  <path d="M101 66h46" stroke="#0b2024" stroke-width="3" stroke-dasharray="5 3"/>
+  <path d="M19 44h97l8 5v19l-12 10H95l-5 8-52 35-17-2Zm21 37 2 20 29-20Z" fill-rule="evenodd" fill="url(#tenglong-side)"/>
+  <path d="M18 43h13l8-4h63l19 10v12l-5 4H24Z" fill="url(#tenglong-alloy)"/>
+  <path d="M34 45h66l13 6H34Zm-6 13h86m-82 4h83" fill="none" stroke="#79bcb3" stroke-width="1.05"/>
+  <path d="M45 69h54l-15 8H40l-4 4 3 28 41-28m-52-5 6 37L84 82" fill="none" stroke="#588f89" stroke-width="1.15"/>
+  <path d="M94 70h22l-7 9H93L81 90H68Z" fill="url(#tenglong-mold)" stroke="#6ea39f"/>
+  <path d="M99 73h12m-16 3h12M72 88l7-1 12-11" fill="none" stroke="#81b6ac" stroke-width=".95"/>
+  <rect x="42" y="69" width="24" height="5" rx="2.5" fill="#081a20" stroke="#659890" stroke-width="1.1"/>
+  <use xlink:href="#tenglong-pin" x="32" y="71"/>
+  <use xlink:href="#tenglong-pin" x="107" y="59"/>
+  <path d="M10 42h11l4 6 4 51 7 16-2 9-16 1-5-6L6 50Z" fill="url(#tenglong-mold)"/>
+  <path d="M15 48h5l5 55 6 16H20M11 60l5 45" fill="none" stroke="#6eada4" stroke-width="1.2"/>
+  <path d="M10 49l6 65" stroke="#99cec3" stroke-width="2.6" stroke-dasharray="1 3"/>
+  <path d="M143 46h9l12-7h16v38h-18l-12-5h-7Z" fill="url(#tenglong-mold)"/>
+  <path d="M147 47h7v25h-7Z" fill="url(#tenglong-flute)" stroke="#75afa7" stroke-width="1"/>
+  <!-- Deep curved polymer magazine, fluted sides and angled shoe -->
+  <path d="M261 91h53q8 43 49 63l-45 24q-47-31-57-87Z" fill="url(#tenglong-mold)"/>
+  <path d="m267 107 48-7 3 8-48 8Z" fill="url(#tenglong-alloy)" stroke="#689e99" stroke-width="1.05"/>
+  <path d="M274 115q12 35 43 56m-3-62q11 29 40 45" fill="none" stroke="#75afa2" stroke-width="1.05"/>
+  <use xlink:href="#tenglong-rib" transform="translate(278 116) scale(1.05 .88)"/>
+  <use xlink:href="#tenglong-rib" transform="translate(288 114.5) scale(1 .835)"/>
+  <use xlink:href="#tenglong-rib" transform="translate(298 113) scale(.96 .79)"/>
+  <use xlink:href="#tenglong-rib" transform="translate(308 111) scale(.92 .75)"/>
+  <path d="M275 125q24-3 47-7m-36 26 46-13m-31 28 44-17" stroke="#0a1a20" stroke-width="4" fill="none"/>
+  <path d="M275 125q24-3 47-7m-36 26 46-13m-31 28 44-17" stroke="#79a9a1" stroke-width="1.05" fill="none"/>
+  <path d="m309 170 45-22 10 5 1 4-48 23-8-6Z" fill="url(#tenglong-alloy)"/>
+  <path d="m316 174 42-20" stroke="#59908c" stroke-width="1.2"/>
+  <!-- Grip, trigger and guard -->
+  <path d="M193 90h29v11l-8 8-7 30v14l-4 4-37-7-1-4 10-11 9-28-2-8Z" fill="url(#tenglong-mold)"/>
+  <path d="m189 103 19 6-7 35-4 6-23-5 9-15Z" fill="url(#tenglong-check)" stroke="#598d89" stroke-width="1.1"/>
+  <path d="m192 99 18 6m-36 35 10-29m-15 36 34 7m-17-35 18 6m-21 5 18 6" fill="none" stroke="#6caaa1" stroke-width="1.15"/>
+  <use xlink:href="#tenglong-pin" x="198" y="113"/>
+  <path d="M212 90h7v11l6 6h25l7-5V91h6v14l-11 8h-28l-12-9Z" fill="url(#tenglong-side)"/>
+  <path d="M232 90q9 7 1 14 12-3 5-14Z" fill="#31605b" stroke-width="1.2"/>
+  <!-- Exposed gas collar, front post and long barrel -->
+  <path d="M480 53h140v12H480Z" fill="url(#tenglong-alloy)"/>
+  <path d="M511 55h97m-71 7h70" stroke="#70aea4" stroke-width="1"/>
+  <path d="M509 42h22l9 10v16h-11l-4 4h-15Z" fill="url(#tenglong-side)"/>
+  <path d="M512 40h8l5-13 4-2h8v14l-5 6v4h-20Zm15-3h6v-8h-4Z" fill="url(#tenglong-alloy)" fill-rule="evenodd"/>
+  <path d="M517 45h19l9 3v5h-28Z" fill="url(#tenglong-alloy)" stroke="#76afa6"/>
+  <path d="M537 44h7v10h-7Zm-21 10h8v14h-8Z" fill="url(#tenglong-flute)" stroke="#709e98" stroke-width="1"/>
+  <use xlink:href="#tenglong-pin" x="532" y="60"/>
+  <path d="M583 51h7v16h-7Zm19 0h9v16h-9Z" fill="url(#tenglong-alloy)" stroke="#7fb5af" stroke-width="1.1"/>
+  <path d="M609 49h13l4 2h25l3 3v10l-3 3h-25l-4 2h-13Z" fill="url(#tenglong-alloy)"/>
+  <path d="M612 50h9v18h-9Z" fill="url(#tenglong-flute)" stroke="#71a6a0" stroke-width="1"/>
+  <path d="M626 54h21v3h-21Zm0 7h21v3h-21Z" fill="#07171e" stroke="#60938d" stroke-width=".9"/>
+  <!-- Angled foregrip -->
+  <path d="M365 77h93v14h-18l-38 23-5 8h-26l-2-6 10-8 5-14-19-6Zm30 18-4 12 23-12Z" fill="url(#tenglong-mold)" fill-rule="evenodd"/>
+  <path d="M372 87h80m-67 25 6-21h39l-33 20Zm-10 6h20l7-8 34-20" fill="none" stroke="#609790" stroke-width="1.15"/>
+  <path d="M402 111l33-20" stroke="#83bfb5" stroke-width="3.4" stroke-dasharray="1 3"/>
+  <use xlink:href="#tenglong-pin" x="383" y="88"/>
+  <use xlink:href="#tenglong-pin" x="445" y="88"/>
+  <!-- Faceted long handguard -->
+  <path d="M327 38h173l12 7v26l-10 11H328Z" fill="url(#tenglong-side)"/>
+  <path d="M334 41h164l9 5v9H334Z" fill="url(#tenglong-alloy)" stroke="#719f9c" stroke-width="1.1"/>
+  <path d="M333 56h174v12H333Zm6 15h163l-6 8H339Z" fill="#193a3e" stroke="#618f90" stroke-width="1"/>
+  <use xlink:href="#tenglong-port" x="355" y="44"/>
+  <use xlink:href="#tenglong-port" x="372" y="44"/>
+  <use xlink:href="#tenglong-port" x="389" y="44"/>
+  <use xlink:href="#tenglong-port" x="406" y="44"/>
+  <use xlink:href="#tenglong-port" x="423" y="44"/>
+  <use xlink:href="#tenglong-port" x="440" y="44"/>
+  <use xlink:href="#tenglong-port" x="457" y="44"/>
+  <use xlink:href="#tenglong-port" x="474" y="44"/>
+  <use xlink:href="#tenglong-port" x="491" y="44"/>
+  <use xlink:href="#tenglong-slot" x="350" y="58.5"/>
+  <use xlink:href="#tenglong-slot" x="379" y="58.5"/>
+  <use xlink:href="#tenglong-slot" x="408" y="58.5"/>
+  <use xlink:href="#tenglong-slot" x="437" y="58.5"/>
+  <use xlink:href="#tenglong-slot" x="466" y="58.5"/>
+  <path d="M351 75h140" stroke="#091c20" stroke-dasharray="9 5" stroke-width="3.4"/>
+  <path d="M334 39h10v43h-10Zm165 17h9v13l-9 10Z" fill="url(#tenglong-mold)" stroke="#70a89e" stroke-width="1.15"/>
+  <use xlink:href="#tenglong-pin" x="339" y="49"/>
+  <use xlink:href="#tenglong-pin" x="339" y="71"/>
+  <use xlink:href="#tenglong-pin" x="494" y="62"/>
+  <path d="M350 81h141v5H350Zm-182-49h327v5H168Z" fill="url(#tenglong-track)" stroke="#6cb1a7" stroke-width="1"/>
+  <!-- Receiver and right-side charging handle -->
+  <path d="M157 44l12-7h164v45l-14 4-1 15-55 8-8-15h-65l-4-6-22-5-7-8Z" fill="url(#tenglong-side)"/>
+  <path d="M162 45l10-7h156v28H163Z" fill="url(#tenglong-alloy)" stroke="#70b6ac" stroke-width="1.05"/>
+  <path d="M163 49h25l5-6h132m-160 6v29l9 3h13l7 8h60m-84-20h155m-149-6h130" fill="none" stroke="#6aa49d" stroke-width="1.05"/>
+  <path d="M182 50h40l6-4h70l8 6h13v10H182Z" fill="#07171f" stroke="#65a29b" stroke-width="1.05"/>
+  <path d="M236 47h60l8 6h11v6h-79Z" fill="url(#tenglong-alloy)" stroke="#5d9791" stroke-width="1.1"/>
+  <path d="M240 51h44m-44 4h21m45 0h5m10-8v15m4-15v15" stroke="#7baea6" stroke-width="1"/>
+  <path d="M218 51h17l5 5-4 4h-12l-18 6h-12v-9Z" fill="url(#tenglong-side)" stroke="#8ac3b7" stroke-width="1.1"/>
+  <path d="M192 56h20v10h-20Z" fill="url(#tenglong-flute)" stroke="#66a59c" stroke-width="1.05"/>
+  <path d="M180 73h67l11 5h53v17l-45 7-7-13h-67l-5-5h-7Z" fill="url(#tenglong-mold)" stroke="#4f8984" stroke-width="1.05"/>
+  <path d="M266 79h45l-2 14-38 5Zm-5 25 59-8v6l-57 8Z" fill="url(#tenglong-alloy)" stroke="#6eaba0" stroke-width="1.05"/>
+  <path d="M272 83h30m-25 4h20m-21 4h11m-67-15h16m-19 8h14" stroke="#6da29e" stroke-width="1"/>
+  <path d="m201 74 17 7-3 5-17-5Zm41 2h15l6 4-2 5h-17l-5-4Z" fill="url(#tenglong-alloy)" stroke="#79b4a9" stroke-width="1.1"/>
+  <use xlink:href="#tenglong-pin" x="174" y="75"/>
+  <use xlink:href="#tenglong-pin" x="200" y="78"/>
+  <use xlink:href="#tenglong-pin" x="250" y="81"/>
+  <use xlink:href="#tenglong-pin" x="319" y="76"/>
+  <!-- Folding rear sight and raised optic -->
+  <path d="M166 35v-6l6-7h7v7h12v6Z" fill="url(#tenglong-alloy)"/>
+  <path d="M200 36v-5l7-7h83l7 7v5Zm11-5h24v-3h-21Zm43 0h31l-3-3h-28Z" fill-rule="evenodd" fill="url(#tenglong-side)" stroke="#8ac5b7" stroke-width="1.1"/>
+  <path d="M215 19h66v5h-66Z" fill="url(#tenglong-track)" stroke="#75aea7" stroke-width="1"/>
+  <path d="M222 19v-4l6-6h15l8 5h9l7-10h10l2 15Z" fill="url(#tenglong-mold)"/>
+  <path d="M264 15l6-9h4l2 9Z" fill="#408782" stroke="#b9f1e1" stroke-width="1"/>
+  <path d="M228 17h44m-43-4h8" stroke="#6fa29b" stroke-width="1"/>
+  <use xlink:href="#tenglong-pin" x="244" y="30"/>
+  <use xlink:href="#tenglong-pin" x="244" y="14"/>
+</svg>
