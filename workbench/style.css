@@ -100,6 +100,9 @@ aside .panel{padding:20px var(--pad)}
 .toggle input:checked+i{background:#275a53}.toggle input:checked+i::before{background:var(--mint);transform:translateX(11px)}
 .toggle input:focus-visible+i{outline:2px solid var(--mint)}
 #strategy{margin:20px 0 0}
+#barrelBox{margin-top:15px;color:var(--soft);font-size:13px}
+#barrelHint{color:var(--muted);font-size:11px}
+#barrelBox .modelPicks{grid-template-columns:1fr 1fr;margin-top:8px}
 .pullBox{margin-top:15px;padding-top:13px;border-top:1px solid var(--line)}
 .pullBox .toggle{margin:0;color:var(--soft)}
 .pullInput{display:flex;align-items:center;gap:5px;padding:0 8px;border:1px solid #365954;background:#0a191d;border-radius:6px;color:var(--mint);font:15px var(--mono)}

@@ -80,6 +80,13 @@
     <input id="pullRange" class="bar" type="range" min="0.5" max="2" step="0.01" value="1.20" aria-label="下拉负担上限滑块">
     <div class="spread"><button id="pullInfo" aria-label="查看满改 AS Val 参照与下拉公式">满改 AS Val = 1.00× <svg class="ico"><use href="#help"/></svg></button><span id="pullHint"></span></div>
    </div>
+   <div id="barrelBox" hidden>
+    <div class="spread">MK47 枪管 <span id="barrelHint"></span></div>
+    <div role="group" aria-label="切换 MK47 枪管" class="modelPicks">
+     <button data-barrel="mk47">余烬</button>
+     <button data-barrel="mk47-aozhan">鏖战</button>
+    </div>
+   </div>
    <div id="strategy">
     <label for="mode">精校策略</label>
     <select id="mode">
@@ -145,6 +152,8 @@
      <div id="artK416" data-art="k416" hidden><!--k416.svg--></div>
      <div id="artSVCH" data-art="svch" hidden><!--svch.svg--></div>
      <div id="artTenglong" data-art="tenglong" hidden><!--tenglong.svg--></div>
+     <div id="artMk47" data-art="mk47" hidden><!--mk47.svg--></div>
+     <div id="artK437" data-art="k437" hidden><!--k437.svg--></div>
     </div>
     <div id="genericArt" hidden><svg class="ico"><use href="#aim"/></svg></div>
    </div>

@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 660 184" aria-hidden="true" stroke="#88dfd4" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" fill="#10262d">
+  <defs>
+    <linearGradient id="k437-slide" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#234951"/><stop offset=".14" stop-color="#40787b"/>
+      <stop offset=".26" stop-color="#23474e"/><stop offset=".55" stop-color="#17383e"/>
+      <stop offset=".86" stop-color="#0a1c23"/><stop offset="1" stop-color="#305c60"/>
+    </linearGradient>
+    <linearGradient id="k437-frame" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#2f6166"/><stop offset=".22" stop-color="#214648"/>
+      <stop offset=".8" stop-color="#0e262f"/><stop offset="1" stop-color="#091b24"/>
+    </linearGradient>
+    <linearGradient id="k437-stock" x1="0" y1=".1" x2="1" y2=".5">
+      <stop stop-color="#0b1f28"/><stop offset=".26" stop-color="#284b4c"/>
+      <stop offset=".58" stop-color="#193b40"/><stop offset=".98" stop-color="#0a1a1f"/>
+    </linearGradient>
+    <pattern id="k437-gear" width="6" height="5" patternUnits="userSpaceOnUse">
+      <path d="M.5 5V1H5v4" stroke-width=".94" stroke="#7bbfae" fill="#254b4a"/>
+    </pattern>
+    <pattern id="k437-ring" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path d="M1 0v5" stroke="#68a098" stroke-width="1.2"/><path d="M3 0v5" stroke="#0c2128"/>
+    </pattern>
+    <pattern id="k437-tread" width="6.5" height="6.5" patternUnits="userSpaceOnUse">
+      <path d="M0 0h4.5L0 4.5m6.5-2.4v4.4H2Z" stroke="none" fill="#447571"/>
+    </pattern>
+    <g id="k437-hinge" stroke-width="1">
+      <circle r="3.35" stroke="#69a9a1" fill="#091b23"/>
+      <path d="m0-1.6 1.5 1v1.4L0 1.7l-1.5-1V-.6Z" stroke="#8cc7b7"/>
+    </g>
+    <g id="k437-oval" stroke-width="1.05">
+      <rect width="26" height="8" rx="3.75" fill="#06181e" stroke="#6aa09d"/>
+      <path d="M3 6h20" stroke="#2f5254"/>
+    </g>
+    <g id="k437-trio" stroke-width=".96">
+      <path d="M0 0h5l5 8H5Zm9 0h5l5 8h-5Zm9 0h5l5 8h-5Z" fill="#091a20" stroke="#589c96"/>
+    </g>
+    <g id="k437-magwell" fill="none" stroke-width="1.1">
+      <path d="M0 0Q.5 28 12 54" stroke="#07171d" stroke-width="6"/>
+      <path d="M-2 0q0 28 12 55M2 0q1 28 12 53" stroke="#619e98"/>
+    </g>
+  </defs>
+  <!-- Adjustable cheek rest and folding hinge -->
+  <path d="M87 44h106v33l-11 5h-67L90 68Z" fill="url(#k437-slide)"/>
+  <path d="M113 49h56m-56 5h51m-47 13h54m-45 11h40" stroke="#6ca69e" stroke-width="1"/>
+  <path d="M117 70h48" stroke="#06161a" stroke-width="4" stroke-dasharray="6 4"/>
+  <path d="M19 48h113l-2 23-10 13H98l-47 39H20Zm25 41v21l26-21Z" fill="url(#k437-frame)" fill-rule="evenodd"/>
+  <path d="M19 46h12l13-10h69l9 10 9 2-4 16H24Z" fill="url(#k437-slide)"/>
+  <path d="M38 46h77l-6-6H46ZM30 51h92m-91 8h83m-88 9h85M36 79h52l-48 37-9-11V77" fill="none" stroke="#68a69e" stroke-width="1.12"/>
+  <path d="M73 82h22l17-14h14l-8 14h-17l-21 18-14-3Z" fill="url(#k437-stock)" stroke="#8ac3b6"/>
+  <path d="M74 93l11-7h13l16-14m-73 42 37-28" fill="none" stroke="#5d9b93"/>
+  <rect x="42" y="71" width="21" height="6" rx="3" stroke="#73b4ab" fill="#0b181f"/>
+  <path d="M65 52h32v5H65Z" fill="url(#k437-ring)" stroke-width=".9" stroke="#66a298"/>
+  <use xlink:href="#k437-hinge" x="36" y="72"/>
+  <use xlink:href="#k437-hinge" x="114" y="54"/>
+  <path d="M10 44h11l6 7v54l6 10-1 11H16L8 115 6 52Z" fill="url(#k437-stock)"/>
+  <path d="M17 50h5v60l6 11H19l-4-8Z" fill="none" stroke="#6ca698" stroke-width="1.1"/>
+  <path d="m10 51 2 62" stroke="#8bbeb1" stroke-width="3" stroke-dasharray="1 3.5"/>
+  <path d="M165 40h19l8 7v33l-13 7h-14Z" fill="url(#k437-stock)"/>
+  <path d="M169 38h9v49h-9Z" fill="url(#k437-slide)" stroke="#74b3ac"/>
+  <path d="M169 45h9m-9 13h9m-9 9h9m-9 13h9" stroke="#74b3ac"/>
+  <path d="M182 49h8v22h-8Z" fill="url(#k437-ring)" stroke="#548c84" stroke-width=".92"/>
+  <!-- Ribbed extended magazine -->
+  <path d="M295 91h50l2 22q2 23 15 53l-49 12q-14-34-16-62Z" fill="url(#k437-stock)"/>
+  <path d="M298 111l48-2 1 7-47 4Z" fill="url(#k437-slide)" stroke="#5e9f94"/>
+  <use xlink:href="#k437-magwell" x="304" y="119"/>
+  <use xlink:href="#k437-magwell" transform="translate(315 118) scale(1 .97)"/>
+  <use xlink:href="#k437-magwell" transform="translate(327 118) scale(1 .92)"/>
+  <use xlink:href="#k437-magwell" transform="translate(339 117) scale(1 .89)"/>
+  <path d="M301 129l46-4m-43 18 47-6m-43 21 47-9m-43 19 47-10" fill="none" stroke="#0b2026" stroke-width="4"/>
+  <path d="M301 129l46-4m-43 18 47-6m-43 21 47-9m-43 19 47-10" fill="none" stroke="#649d92" stroke-width="1.15"/>
+  <path d="M310 172l51-12 4 8-51 13Z" fill="url(#k437-slide)"/>
+  <path d="m316 177 45-11" stroke="#628e8d" stroke-width="1"/>
+  <!-- Polymer grip and trigger opening -->
+  <path d="M211 84h35l-2 23-8 8-6 21-6 9 1 15-4 4-36-10v-8l11-18 11-25Z" fill="url(#k437-stock)"/>
+  <path d="m211 109 23 6-15 34-1 7-25-7Z" fill="url(#k437-tread)" stroke="#76a79c"/>
+  <path d="m214 104 19 6m-45 40 33 10m-24-17 10-17" fill="none" stroke="#71b5aa" stroke-width="1.05"/>
+  <use xlink:href="#k437-hinge" x="217" y="119"/>
+  <path d="M240 91h7v11q0 8 8 8h20l10-7V90h7v18l-15 8h-24q-13 0-13-12Z" fill="url(#k437-frame)"/>
+  <path d="M260 94q6 6 1 13 12-2 9-13Z" fill="#336866" stroke="#89bfb3"/>
+  <!-- Long barrel and slotted shroud -->
+  <path d="M523 55h93v12h-93Z" fill="url(#k437-slide)"/>
+  <path d="M551 57h54m-49 6h48" stroke="#699e99" stroke-width="1.05"/>
+  <path d="M545 49h12v21h-12Z" fill="url(#k437-stock)"/>
+  <path d="M548 51v17m4-17v17" stroke="#7eb6a6" stroke-width=".95"/>
+  <path d="M594 50h15l4-4h38l3 3v24h-39l-6-3h-15Z" fill="url(#k437-slide)"/>
+  <path d="M599 50h11v20h-11Zm17-3h7v25h-7Z" fill="url(#k437-ring)" stroke="#659995" stroke-width=".92"/>
+  <path d="M629 53h22v4h-22l-2-2Zm0 10h22v4h-22l-2-2Z" fill="#08181d" stroke="#508e89" stroke-width="1.05"/>
+  <path d="M623 60h30" stroke="#69a699" stroke-width="1"/>
+  <!-- Short stop and rail mount -->
+  <path d="M394 84h81v12h-17l-3 13 7 19-4 7h-29l-9-25-10-9-16-4Z" fill="url(#k437-stock)"/>
+  <path d="M399 93h72m-53 5h35l-4 10 8 20h-24l-8-22Z" fill="url(#k437-tread)" stroke="#6aaca2" stroke-width="1.05"/>
+  <path d="m426 111 25 0m-23 6h25m-22 6h23m-21 8h23" stroke="#75a79c" stroke-width="1.1"/>
+  <use xlink:href="#k437-hinge" x="407" y="90"/>
+  <use xlink:href="#k437-hinge" x="463" y="90"/>
+  <!-- Monolithic high receiver and forend -->
+  <path d="M188 35h340l17 12v27l-14 12H366l-16 15-4 6-57 3-6-12h-57l-18-7-20-4Z" fill="url(#k437-frame)"/>
+  <path d="M192 36h335l14 12v8H192Z" fill="url(#k437-slide)" stroke="#7bb8b2"/>
+  <path d="M198 39h328M197 53h335M360 58h179v13H360Zm0 16h173l-10 9H360Z" fill="#1b363c" stroke="#618f8a" stroke-width="1.05"/>
+  <path d="M353 37h9v48h-9Zm182 13h7v21l-4 5h-3Z" fill="url(#k437-stock)" stroke="#6eada4" stroke-width="1"/>
+  <use xlink:href="#k437-trio" x="375" y="42"/>
+  <use xlink:href="#k437-trio" x="409" y="42"/>
+  <use xlink:href="#k437-trio" x="443" y="42"/>
+  <use xlink:href="#k437-trio" x="477" y="42"/>
+  <use xlink:href="#k437-oval" x="371" y="60"/>
+  <use xlink:href="#k437-oval" x="403" y="60"/>
+  <use xlink:href="#k437-oval" x="435" y="60"/>
+  <use xlink:href="#k437-oval" x="467" y="60"/>
+  <use xlink:href="#k437-oval" x="499" y="60"/>
+  <path d="M375 78h150" stroke="#07191e" stroke-width="4.5" stroke-dasharray="17 15"/>
+  <path d="M368 85h146v5H368Zm-177-55h334v5H191Z" fill="url(#k437-gear)" stroke="#629989" stroke-width=".94"/>
+  <path d="M194 31v-7h25v4l-6 5Zm304 1v-3h10l8-9h9v12Z" fill="url(#k437-slide)"/>
+  <path d="M202 25v4m5-4v4m312-6v6m3-6v6" stroke="#78b0a9" stroke-width="1"/>
+  <use xlink:href="#k437-hinge" x="357.5" y="43"/>
+  <use xlink:href="#k437-hinge" x="357.5" y="78"/>
+  <!-- Recessed side light -->
+  <path d="M455 42h12l5-4h23l4 4h30v9h-74l-4-4Z" fill="url(#k437-slide)" stroke="#84c0b3"/>
+  <path d="M516 39h18l4 3v8l-4 4h-18Z" fill="url(#k437-slide)"/>
+  <path d="M519 40h11v13h-11Z" fill="url(#k437-ring)" stroke-width=".9" stroke="#629e98"/>
+  <path d="M460 43v6m5-6v6m9-8v8m19-8v8m7-6v6m35-6v6" stroke="#669e99" stroke-width="1.05"/>
+  <!-- Side charging handle and bolt port -->
+  <rect x="201" y="42" width="143" height="9" rx="3.5" stroke="#508f88" fill="#091922"/>
+  <path d="M207 48h126" stroke="#376665" stroke-width="1.25"/>
+  <path d="M283 41h39l7 8-6 4h-41l-4-5Z" fill="url(#k437-slide)" stroke="#83c5bc"/>
+  <path d="M290 44h26v6h-26Z" fill="url(#k437-ring)" stroke="#507d79" stroke-width="1"/>
+  <path d="M194 59h33l8-4h87l10 5h17v13H210l-16-6Z" fill="url(#k437-stock)" stroke="#53948c"/>
+  <path d="M240 57h79l7 5v8h-90v-8Z" fill="#07171c" stroke="#619e97" stroke-width="1"/>
+  <path d="M272 58h44l6 4v5h-50Z" fill="url(#k437-slide)" stroke="#84c1b5" stroke-width="1"/>
+  <path d="M281 61h25m-21 3h18m-83 8h91m-79 3h110" stroke="#59978e" stroke-width="1"/>
+  <path d="M199 75h33l8 3h38l7 6h10l7-6h47l-5 21-50 5-10-10h-59l-23-10Z" fill="#142e35" stroke="#578d86"/>
+  <path d="M292 102l57-5v9l-59 6-2-7Z" fill="url(#k437-slide)" stroke="#83beb0"/>
+  <path d="M306 82h34l-2 12-36 3-3-7Z" fill="url(#k437-stock)" stroke="#487879"/>
+  <path d="M310 86h16m-17 4h26m-91-1h23" stroke="#64998e" stroke-width="1.05"/>
+  <path d="m226 80 16 3 2 4-4 2-16-3Zm49-1h11l4 4-3 4h-13l-3-4Z" fill="url(#k437-slide)" stroke="#79bdb1" stroke-width="1.15"/>
+  <use xlink:href="#k437-hinge" x="203" y="64"/>
+  <use xlink:href="#k437-hinge" x="225" y="83"/>
+  <use xlink:href="#k437-hinge" x="278" y="83"/>
+  <use xlink:href="#k437-hinge" x="342" y="65"/>
+  <!-- Raised optic with a forward angled lens -->
+  <path d="M227 32v-6l9-5h76l10 7v4Zm8-4h29v-4h-24Zm47 0h29l-6-4h-23Z" fill="url(#k437-frame)" fill-rule="evenodd" stroke="#88beb5"/>
+  <path d="M240 17h67v5h-67Z" fill="url(#k437-gear)" stroke-width="1"/>
+  <path d="M247 17v-5l7-6h17l5 5h10l7-8h10l2 14Z" fill="url(#k437-stock)"/>
+  <path d="m289 14 7-9h5l1 9Z" fill="#4a8e8a" stroke="#aae1d1" stroke-width="1"/>
+  <path d="M252 14h32m-28-5h13" stroke="#69a29a" stroke-width="1"/>
+  <use xlink:href="#k437-hinge" x="274" y="27"/>
+  <use xlink:href="#k437-hinge" x="264" y="12"/>
+</svg>

@@ -1,12 +1,18 @@
 # VECTOR 改枪分析台
 
-面向《三角洲行动》PC 烽火地带的离线配装对比工具。内置 AS Val、汤姆逊、K416、SVCH 和腾龙，支持导入自定义枪械、比较精校、调整评分权重、查看持枪和开镜移速、导出 CSV。
+面向《三角洲行动》PC 烽火地带的离线配装对比工具。内置 AS Val、汤姆逊、K416、SVCH、腾龙、MK47 和 K437，支持导入自定义枪械、比较精校、调整评分权重、查看持枪和开镜移速、导出 CSV。
 
 **[下载单文件离线版](https://github.com/wangz35/vector-workbench/releases/latest/download/vector-workbench.html)** · [版本记录](https://github.com/wangz35/vector-workbench/releases) · [使用说明](workbench/使用说明.md)
 
 用 Chrome 或 Edge 打开下载的 HTML 即可使用。也可以从仓库下载 [改枪分析台.html](改枪分析台.html)。浏览器内新增的枪械和设置保存在本机。换设备或移动页面前，请从「本地枪械库」导出自定义记录。
 
-![SVCH 25 发扩容的屏息榜与非屏息重排](docs/svch.png)
+## v1.1.0 新增枪械
+
+MK47 固定 AKM 40 发延长匣，在筛选区选择余烬或鏖战。更换枪管会同步更新兼容前握把、护木片容量和初速。K437 固定长矛手长枪管和 45 发扩容。两把枪都支持枪口对比、枪管反拉、屏息重排和自定义权重。
+
+![MK47 鏖战枪管的屏息配装榜](docs/mk47.png)
+
+[查看 K437 配装榜](docs/k437.png) · [查看 SVCH 屏息重排](docs/svch.png)
 
 ## 怎么读两种排名
 
@@ -41,6 +47,7 @@ node workbench/test-rank-map.cjs
 node workbench/test-thompson.cjs
 node workbench/test-rifles.cjs
 node workbench/test-tenglong.cjs
+node workbench/test-mk.cjs
 node workbench/benchmark.cjs
 ```
 

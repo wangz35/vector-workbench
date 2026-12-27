@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 660 184" aria-hidden="true" stroke="#87ddd0" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="#10272e">
+  <defs>
+    <linearGradient id="mk47-anodized" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#15373d"/><stop offset=".15" stop-color="#458889"/>
+      <stop offset=".31" stop-color="#2c5c60"/><stop offset=".5" stop-color="#173a44"/>
+      <stop offset=".83" stop-color="#071820"/><stop offset="1" stop-color="#285459"/>
+    </linearGradient>
+    <linearGradient id="mk47-chassis" x1="0" x2=".02" y1="0" y2="1">
+      <stop stop-color="#29575d"/><stop offset=".32" stop-color="#1e454b"/>
+      <stop offset=".7" stop-color="#112b33"/><stop offset="1" stop-color="#091a21"/>
+    </linearGradient>
+    <linearGradient id="mk47-molded" x1="0" x2="1" y1=".7" y2=".06">
+      <stop stop-color="#091a22"/><stop offset=".3" stop-color="#1d3a3f"/>
+      <stop offset=".51" stop-color="#234d50"/><stop offset=".88" stop-color="#152c32"/>
+      <stop offset="1" stop-color="#0a1c22"/>
+    </linearGradient>
+    <pattern id="mk47-notch" patternUnits="userSpaceOnUse" width="6.5" height="5">
+      <path d="M.9 5V.8h4.3V5" stroke="#78b8ad" fill="#193b40" stroke-width="1"/>
+    </pattern>
+    <pattern id="mk47-knurl" patternUnits="userSpaceOnUse" width="5" height="6">
+      <path d="M.5 0 5 3 .5 6M5 0 .5 3 5 6" fill="none" stroke="#48877f" stroke-width=".85"/>
+    </pattern>
+    <pattern id="mk47-ridge" patternUnits="userSpaceOnUse" width="4.5" height="4">
+      <path d="M1 0v4" stroke="#74b5a9"/><path d="M3 0v4" stroke="#09181d" stroke-width="1.75"/>
+    </pattern>
+    <g id="mk47-pin" stroke-width=".95">
+      <circle r="3.2" stroke="#6eaca5" fill="#0c2129"/>
+      <path d="m-1.2-1 2.4 2m0-2-2.4 2" stroke="#80b6a9"/>
+    </g>
+    <g id="mk47-hole" stroke="#5e9992" stroke-width="1.05">
+      <path d="M0 0h12a2 2 0 0 1 2 2v1a2 2 0 0 1-2 2H0a4.5 4.5 0 1 1 0-5Z" fill="#061820"/>
+      <path d="M-6 3.5Q-6 5-3 5" stroke="#2e595c" fill="none"/>
+    </g>
+    <g id="mk47-cell" stroke="#5e9a94" stroke-width=".95" fill="#081a20">
+      <path d="m0 0 15 0-7 8H-7Z"/><path d="m0 2 10 0" stroke="#233f40"/>
+    </g>
+    <g id="mk47-rib" fill="none">
+      <path d="M0 0Q15 37 61 54" stroke="#06171b" stroke-width="6.2"/>
+      <path d="M-2 1Q14 39 60 56M2-1Q17 36 62 52" stroke="#76b4a6" stroke-width="1.15"/>
+    </g>
+  </defs>
+  <!-- Stock struts, open lower triangle and overmold -->
+  <path d="M80 48h90l10 4v22h-71l-7-7H80Z" fill="url(#mk47-anodized)"/>
+  <path d="M123 52h35m-35 13h35m-49 4h44" stroke="#5f9894" fill="none" stroke-width="1.1"/>
+  <path d="M112 71h41" stroke="#081a20" stroke-width="3" stroke-dasharray="5 3"/>
+  <path d="M19 48h104l5 6v17l-7 7H98l-60 42H21Zm17 33-1 26 37-26Z" fill="url(#mk47-chassis)" fill-rule="evenodd"/>
+  <path d="M24 50h12l5-8h66l14 7v14l-8 5H24Z" fill="url(#mk47-anodized)"/>
+  <path d="M34 53h81l-10-6H44m-13 9h73m-66 8h73l6-4M29 74h57l-54 38M28 74v33" stroke="#78afa8" fill="none" stroke-width="1.15"/>
+  <path d="M51 44h12v22H51Zm52 4h6v16h-6Z" stroke="#62978e" fill="url(#mk47-ridge)" stroke-width=".92"/>
+  <path d="m72 87 22-16h21l-8 13-8 2-6 9-25 6Z" fill="url(#mk47-molded)" stroke="#73b8aa"/>
+  <path d="m79 94 11-3 9-12h9m-17-3h15" fill="none" stroke="#6fa398"/>
+  <rect x="37" y="71" width="20" height="5" rx="2.5" fill="#06151b" stroke="#5d988f"/>
+  <use xlink:href="#mk47-pin" x="117" y="72"/>
+  <path d="M7 53 12 45h10l4 6 3 58 5 7v7H15l-4-7Z" fill="url(#mk47-molded)"/>
+  <path d="m16 50 3 65 7 3m-5-67 3 58" stroke="#62a397" fill="none" stroke-width="1.1"/>
+  <path d="M10 55l4 58" stroke="#7dc0b2" stroke-width="2.75" stroke-dasharray="1 3"/>
+  <path d="M154 46h14l7-5h13v44l-10 2-14-13h-10Z" fill="url(#mk47-chassis)"/>
+  <path d="M156 47h8v26h-8Z" fill="url(#mk47-ridge)" stroke="#72aca2" stroke-width="1.1"/>
+  <path d="M167 47v26l9 8" fill="none" stroke="#528988"/>
+  <!-- Stamped arc magazine -->
+  <path d="M254 92l57-4c11 27 34 45 71 53l-23 36c-52-12-94-43-105-85Z" fill="url(#mk47-molded)"/>
+  <path d="M261 104l53-10 6 9-52 12Z" fill="url(#mk47-anodized)" stroke="#74aca2" stroke-width="1.15"/>
+  <path d="M271 110l39-8m-37 14q21 35 79 52m-28-63q17 23 50 33" fill="none" stroke="#59978f" stroke-width="1.1"/>
+  <use xlink:href="#mk47-rib" transform="translate(280 115) scale(1.19 .95)"/>
+  <use xlink:href="#mk47-rib" transform="translate(291 113) scale(1.1 .89)"/>
+  <use xlink:href="#mk47-rib" transform="translate(302 110) scale(.99 .82)"/>
+  <use xlink:href="#mk47-rib" transform="translate(313 107) scale(.9 .75)"/>
+  <path d="M287 134q17-4 39-17m-22 32 35-20m-12 34 30-26" stroke="#06161a" stroke-width="4" fill="none"/>
+  <path d="M287 134q17-4 39-17m-22 32 35-20m-12 34 30-26" stroke="#6eada4" stroke-width="1.15" fill="none"/>
+  <path d="M352 175l25-37 10 2-25 40Z" fill="url(#mk47-anodized)"/>
+  <path d="m359 175 22-33" stroke="#4b827a" stroke-width="1.1"/>
+  <!-- Pistol grip and angular trigger guard -->
+  <path d="M188 90h34l-1 15-9 12-11 34 3 7-5 5-35-8 1-8 22-39Z" fill="url(#mk47-molded)"/>
+  <path d="M190 109l20 6-13 36-23-5Z" fill="url(#mk47-knurl)" stroke="#79afa4" stroke-width="1.05"/>
+  <path d="m190 104 23 6m-25 9-10 23m-9 8 30 7m-20-25 20 7" fill="none" stroke="#639a92"/>
+  <use xlink:href="#mk47-pin" x="198" y="119"/>
+  <path d="M218 93h5v11l7 8h21l5-5V92h7v18l-10 7h-26l-9-10Z" fill="url(#mk47-chassis)"/>
+  <path d="M231 93q11 9 3 16 15-6 5-16Z" fill="#275258"/>
+  <path d="M256 94h8l-7 18h-6Z" fill="url(#mk47-anodized)" stroke="#79b5aa"/>
+  <!-- Exposed barrel and three-port brake -->
+  <path d="M476 51h119v11H476Z" fill="url(#mk47-anodized)"/>
+  <path d="M494 53h87m-75 6h76" fill="none" stroke="#6ea196" stroke-width="1"/>
+  <path d="M496 42h20l9 12v12h-29Z" fill="url(#mk47-chassis)"/>
+  <path d="M504 44v19m4-18 10 12v6" fill="none" stroke="#548783"/>
+  <path d="M578 49h18l4-4h50l3 4v17l-3 2h-49l-5-4h-18Z" fill="url(#mk47-anodized)"/>
+  <path d="M583 49h12v15h-12Z" fill="url(#mk47-ridge)" stroke-width=".9"/>
+  <path d="m608 49-5 15h9l6-15Zm14 0-5 15h9l6-15Zm14 0-5 15h9l6-15Z" fill="#08171d" stroke="#79ada7" stroke-width="1.05"/>
+  <path d="M600 48v17m49-18v19" stroke="#82bab3"/>
+  <!-- Angled foregrip -->
+  <path d="M361 78h93v12h-13l-3 13-13 17h-25l-18-23-21-4Z" fill="url(#mk47-molded)"/>
+  <path d="M372 89h69l-7 11-14 14h-14l-18-20Z" fill="#0c2028" stroke="#5fa29a"/>
+  <path d="M393 94h37l-13 15h-9Z" fill="url(#mk47-knurl)" stroke="#396966"/>
+  <path d="M396 106l9 11h18l11-12" fill="none" stroke="#8ccfc0" stroke-width="2.7" stroke-dasharray="2 3"/>
+  <!-- Perforated handguard -->
+  <path d="M307 35h178l10 9v28l-10 9H307Z" fill="url(#mk47-chassis)"/>
+  <path d="M318 38h165l8 7v6H318Z" fill="url(#mk47-anodized)" stroke="#689b96"/>
+  <path d="M320 53h169v14H320Zm0 17h166l-7 9H320Z" fill="#1c3f42" stroke="#558f89" stroke-width="1"/>
+  <use xlink:href="#mk47-cell" x="334" y="41"/>
+  <use xlink:href="#mk47-cell" x="357" y="41"/>
+  <use xlink:href="#mk47-cell" x="380" y="41"/>
+  <use xlink:href="#mk47-cell" x="403" y="41"/>
+  <use xlink:href="#mk47-cell" x="426" y="41"/>
+  <use xlink:href="#mk47-cell" x="449" y="41"/>
+  <use xlink:href="#mk47-cell" x="472" y="41"/>
+  <use xlink:href="#mk47-hole" x="334" y="57"/>
+  <use xlink:href="#mk47-hole" x="360" y="57"/>
+  <use xlink:href="#mk47-hole" x="386" y="57"/>
+  <use xlink:href="#mk47-hole" x="412" y="57"/>
+  <use xlink:href="#mk47-hole" x="438" y="57"/>
+  <use xlink:href="#mk47-hole" x="464" y="57"/>
+  <path d="M328 74h145" stroke="#07181b" stroke-width="4" stroke-dasharray="15 11"/>
+  <rect x="311" y="36" width="12" height="45" rx="2.5" fill="url(#mk47-molded)" stroke="#619a97"/>
+  <use xlink:href="#mk47-pin" x="317" y="44"/>
+  <use xlink:href="#mk47-pin" x="317" y="72"/>
+  <use xlink:href="#mk47-pin" x="488" y="60"/>
+  <path d="M324 81h152v5H324Zm-141-51h297v5H183Z" fill="url(#mk47-notch)" stroke="#689789" stroke-width=".85"/>
+  <path d="M455 30h6l7-9h11v9h8v4h-32Z" fill="url(#mk47-anodized)"/>
+  <path d="M470 23v5m4-5v5" stroke="#8fbfb8" stroke-width="1"/>
+  <!-- Offset light and front bezel -->
+  <path d="M415 41h14l4-4h27l4 4h27v10h-76l-4-3v-4Z" fill="url(#mk47-anodized)"/>
+  <path d="M475 38h17l5 3v10l-5 2h-17Z" fill="url(#mk47-anodized)"/>
+  <path d="M421 42v8m4-8v8m8-10v10m27-10v10m5-8v8m29-9v9" stroke="#5d9a96" stroke-width="1.1"/>
+  <path d="M480 39h9v13h-9Z" fill="url(#mk47-ridge)" stroke="none"/>
+  <!-- Hybrid receiver -->
+  <path d="M171 46h12l6-11h120v19l4 5v36l-51 10-10-9h-57l-21-11-3-8Z" fill="url(#mk47-chassis)"/>
+  <path d="M187 36h112l10 7v18h-32l-6 5h-91v-9Z" fill="url(#mk47-anodized)" stroke="#74afa8"/>
+  <path d="M192 40h101m-99 4h40m-43 17h69m-74 7h87l6-4h29m-123 5v12l18 11h45" fill="none" stroke="#6aa098" stroke-width="1.15"/>
+  <path d="M164 41h8l6-5h27v6l-10 4h-31Z" fill="url(#mk47-molded)"/>
+  <path d="M169 43h20" stroke="#81ada3" stroke-dasharray="2 2"/>
+  <path d="M206 48h15l6-4h65l9 6v10h-95Z" fill="#07171f" stroke="#5e918b" stroke-width="1.1"/>
+  <path d="M250 46h40l7 5v6h-47Zm-67 5 11-5 7 9-10 7Z" fill="url(#mk47-anodized)" stroke="#78b0a6"/>
+  <path d="M254 49h32m-32 5h17m-54 9h65m10-1h8" stroke="#5c958e" fill="none" stroke-width="1.1"/>
+  <path d="M253 72h45l8 7v11l-38 8-15-11Z" fill="url(#mk47-molded)" stroke="#669996"/>
+  <path d="M257 98l56-10 2 8-55 10Z" fill="url(#mk47-anodized)" stroke="#90c9bc"/>
+  <path d="M264 80h29m-22 5h16m-67 5h27" stroke="#709e96" stroke-width="1.1"/>
+  <path d="M205 76l19-3 4 4-18 6Zm30-1h11l4 4-4 4h-11l-4-4Z" fill="url(#mk47-anodized)" stroke="#83beaf" stroke-width="1.15"/>
+  <use xlink:href="#mk47-pin" x="185" y="73"/>
+  <use xlink:href="#mk47-pin" x="205" y="80"/>
+  <use xlink:href="#mk47-pin" x="240" y="79"/>
+  <use xlink:href="#mk47-pin" x="299" y="82"/>
+  <!-- Open reflex optic -->
+  <path d="M200 33v-5l7-6h83l6 7v4Zm10-5h26v-3h-22Zm45 0h30l-3-3h-27Z" fill="url(#mk47-molded)" fill-rule="evenodd"/>
+  <path d="M217 19h67v4h-67Z" fill="url(#mk47-notch)" stroke-width=".9"/>
+  <path d="M222 19v-5l9-6h16l4 4h13l9-9h9l2 16Z" fill="url(#mk47-chassis)"/>
+  <path d="m267 15 8-10h5l1 10Z" fill="#4b9692" stroke="#9de1d0" stroke-width=".95"/>
+  <path d="M228 16h34m-30-5h12" stroke="#71a497" stroke-width="1.05"/>
+  <use xlink:href="#mk47-pin" x="246" y="27"/>
+  <use xlink:href="#mk47-pin" x="240" y="14"/>
+</svg>

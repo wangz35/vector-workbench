@@ -48,6 +48,15 @@ const extended=()=>sockets.length>coreSockets.length;
 const prefsKey='vector-lab-1';
 const builtins=JSON.parse($('data').textContent);
 const guns=new Map(builtins.map(g=>[g.id,g]));
+// The MK47 profiles share one library entry. Their handguards, grip
+// compatibility and ammo profiles change together with the barrel.
+const mkProfiles=['mk47','mk47-aozhan'].filter(id=>guns.has(id));
+const isMK=id=>mkProfiles.includes(id);
+const arPads=id=>isMK(id)||id==='k416'||id==='k437';
+function libraryList(){
+  const active=isMK(gun?.id)?gun.id:isMK(preferences.mkBarrel)?preferences.mkBarrel:mkProfiles[0];
+  return [...guns.values()].filter(g=>!isMK(g.id)||g.id===active);
+}
 let gun, options, db, q, result, timer, worker, localEngine, current=0, toastTimer, preferences={};
 let pendingQuery=null, working=false;
 try{preferences=JSON.parse(localStorage.getItem(prefsKey)||'{}')||{}}catch{}
@@ -60,7 +69,7 @@ function savePrefs(){
   modelMemory[model]=[...q.weights];
   const covers={...preferences.covers};
   if(gun.covers)covers[gun.id]={mode:q.coverMode,counts:[...q.coverCounts]};
-  preferences={id:gun.id,q:structuredClone(q),model,modelMemory:structuredClone(modelMemory),
+  preferences={id:gun.id,mkBarrel:isMK(gun.id)?gun.id:preferences.mkBarrel,q:structuredClone(q),model,modelMemory:structuredClone(modelMemory),
     covers,lastAxes:Lab.supportsAxes(gun)?model:preferences.lastAxes};
   try{localStorage.setItem(prefsKey,JSON.stringify(preferences))}catch{}
 }
@@ -157,16 +166,19 @@ function coverEffect(a){
   return [['D3','控制'],['D5','操控'],['D6','据枪'],['D4','腰射']].filter(([k])=>a[k])
     .map(([k,n])=>n+signed(a[k])).join('　');
 }
-function setupCovers(){
+function setupCovers(keep=false){
   $('coverBox').hidden=!gun.covers;
   $('rearHead').textContent=gun.covers&&!extended()?'后握 / 护木片':'后握把';
   if(!gun.covers)return;
-  const saved=preferences.covers?.[gun.id];
+  const saved=!keep&&preferences.covers?.[gun.id];
   if(Array.isArray(saved?.counts)){q.coverMode=saved.mode;q.coverCounts=[...saved.counts];}
   try{
     Lab.coverOptions(gun,'custom',q.coverCounts);
     if(!Object.hasOwn(coverLabels,q.coverMode))q.coverMode='auto';
-  }catch{q.coverMode='auto';q.coverCounts=gun.covers.items.map(()=>0);}
+  }catch{
+    if(q.coverMode!=='none')q.coverMode='auto';
+    q.coverCounts=gun.covers.items.map(()=>0);
+  }
   $('coverRows').innerHTML=gun.covers.items.map((id,i)=>{
     const p=gun.parts[id];
     return `<label><span>${esc(p.name)}<small>${coverEffect(p.add)}</small></span>
@@ -306,12 +318,18 @@ $('resetFilter').onclick=()=>{
   syncInputs();run();
 };
 
-function activate(g,restore=false){
+many('[data-barrel]').forEach(btn=>btn.onclick=()=>{
+  const next=guns.get(btn.dataset.barrel);
+  if(!isMK(gun.id)||!next||next===gun)return;
+  activate(next,false,true);
+});
+function activate(g,restore=false,switchBarrel=false){
+  const prior=switchBarrel?structuredClone(q):null;
   options=Lab.describe(g);
   gun=g;
   sockets=[...coreSockets,...(g.extraSlots||[]).map(s=>s.name)];
-  if(g.id==='k416')sockets[4]='底座/握把片';
-  const saved=restore&&preferences.q;
+  if(arPads(g.id))sockets[4]='底座/握把片';
+  const saved=prior||(restore&&preferences.q);
   q=defaultQuery();
   if(saved&&validWeights(saved.weights,saved.weights?.length===6?6:5)
     &&Array.isArray(saved.filters)&&saved.filters.length===options.length){
@@ -324,11 +342,11 @@ function activate(g,restore=false){
   q.held=q.held===true;
   if(!['custom','duration','capacity'].includes(q.holdRule))q.holdRule='capacity';
   if(!Number.isInteger(q.holdTarget)||q.holdTarget<1||q.holdTarget>10000)q.holdTarget=30;
-  const last=preferences.lastAxes||preferences.model;
+  const last=switchBarrel?model:preferences.lastAxes||preferences.model;
   const oldDefault=!Object.hasOwn(preferences.q||{},'pullLimit')&&last==='legacy'&&
     modelMemory.legacy.every((v,i)=>v===Lab.presets.legacy[i]);
   model=Lab.supportsAxes(g)?(!oldDefault&&Object.hasOwn(Lab.presets,last)?last:'pull'):'legacy';
-  q.weights=[...modelMemory[model]];
+  q.weights=[...(prior?.weights||modelMemory[model])];
   if(g.type!=='model'||!['auto','normal','length','neutral','default'].includes(q.mode))q.mode='auto';
   $('gunName').textContent=g.name;
   $('gameMode').textContent=g.mode||'烽火地带 · PC';
@@ -339,8 +357,19 @@ function activate(g,restore=false){
   $('gunArt').hidden=!$('gunArt').querySelector('[data-art]:not([hidden])');
   $('genericArt').hidden=!$('gunArt').hidden;
   $('dataStamp').textContent=[g.source||'本地录入',g.version,g.type==='model'?'完整模型':(g.rms?'记录 · RMS':'记录 · 线性估算')].filter(Boolean).join('   /   ');
-  $('libCount').textContent=idx(guns.size);
-  filterChoices();setupCovers();syncInputs();weightInputs();$('filters').open=q.filters.some(Boolean);
+  $('libCount').textContent=idx(libraryList().length);
+  $('barrelBox').hidden=!isMK(g.id)||mkProfiles.length<2;
+  if(!$('barrelBox').hidden){
+    $('barrelHint').textContent=`${options[1].length-1} 种前握 · ${g.covers.slots.length} 片`;
+    many('[data-barrel]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.barrel===g.id));
+  }
+  filterChoices();setupCovers(switchBarrel);syncInputs();weightInputs();$('filters').open=q.filters.some(Boolean);
+  if(prior){
+    const changes=[];
+    if(prior.filters[1]&&!q.filters[1])changes.push('已解除不兼容的前握把限制');
+    if(prior.coverMode==='custom'&&q.coverMode!=='custom')changes.push('护木片超出容量，已改为自动混搭');
+    if(changes.length)flash(changes.join(' · '));
+  }
   if($('modal').open)$('modal').close();
   result=null;$('rows').innerHTML='';$('best').textContent='—';$('bestTime').textContent='—';
   if(worker)worker.terminate();
@@ -462,17 +491,18 @@ function slotName(i,id,name,row){
     if(!row)return '默认 / 随一体托';
     if(gun.parts[row.ids[2]].name.includes('一体枪托'))return '随枪托';
   }
+  if(i===4&&arPads(gun.id))return '无底座或握把片';
   if(i>=4)return '无'+sockets[i];
   return name;
 }
 const part=(row,i,short=false)=>gun.type==='model'?slotName(i,row.ids[i],gun.parts[row.ids[i]][short?'short':'name'],row):row.ids[i];
 const hasPad=row=>row.ids[4]!==(gun.type==='model'?'0':'—');
-const padLabel=r=>gun.id==='k416'&&part(r,4).includes('握把片')?'握把片':'底座';
+const padLabel=r=>arPads(gun.id)&&part(r,4).includes('握把片')?'握把片':'底座';
 const combo=r=>[1,2,3].map(i=>part(r,i,true)).join('  /  ');
 function extraParts(r,full=false){
   const parts=[];
   for(let i=coreSockets.length;i<sockets.length;i++)parts.push([sockets[i],part(r,i,!full)]);
-  if(gun.id==='tenglong'&&hasFiringData(r))parts.push(['射速',Math.round(r.firing.sustainedRpm)+' 发/分']);
+  if((gun.id==='tenglong'||isMK(gun.id)||gun.id==='k437')&&hasFiringData(r))parts.push(['射速',Math.round(r.firing.sustainedRpm)+' 发/分']);
   if(hasPad(r))parts.push([padLabel(r),part(r,4,!full)]);
   if(gun.covers)parts.push(['护木片',coverText(r,full)]);
   return parts;
@@ -816,7 +846,9 @@ $('helpBtn').onclick=()=>show('计算说明',`
  <p>后坐倍率、镜晃和枪跳越低越好。水平与垂直相等时表格只显示一个倍率。每项得分比例限制在 0 到 1，后坐用 (1 − 相对残差) / 0.60，镜晃用 (1 − 倍率) / 0.85，枪跳用 (1 − 倍率) / 0.40。</p>
  ${builtin(gun.id)?`<p>${esc(gun.source)}　${esc(gun.version)}。内置模型按弹匣容量评估前 10 发或前 10 发和前 15 发，每个窗口模拟 500 次，采用 80 ms 垂直补偿延迟、±15% 力度误差、延迟三发的部分水平修正和手抖，比较相对基准的均方根偏差。${gun.id==='as-val'?'AS Val 的三组开镜读数与玩家反馈吻合。':gun.id==='thompson'?'汤姆逊的开镜只与公开模型核对过，随机后坐范围借用旧版同类冲锋枪估计。':gun.id==='svch'?'SVCH 随机量参考旧版同类射手步枪估算。':['k416','tenglong'].includes(gun.id)?esc(gun.name)+' 随机量参考旧版 PC 数据。':''}分数不代表实测命中率。</p>`:'<p>缺少压枪模型时，直接按录入的水平和垂直相对倍率估算。分数不代表实测命中率。</p>'}
  ${gun.id==='tenglong'?'<h3>腾龙导气箍</h3><p>不装死寂时，原装约 706 发/分，高速约 759 发/分，稳固约 660 发/分。稳固导气箍同时影响水平后坐、水平镜晃、枪跳和面板属性。长连射进入循环段后，水平缩放从 4 调整为 2。可在「限定配件」中单独锁定导气箍。</p>':''}
- ${['k416','svch','tenglong'].includes(gun.id)?`<p>${gun.id==='svch'?'SVCH 长枪管搭配爆发枪机，前 4 发射速更高。10 发弹匣仅计算前 10 发，较大弹匣同时计算前 10 和 15 发。若要按相同发数比较，可先锁定弹匣。':''}死寂消音器会延长开火间隔，模型按实际射击节奏计算压枪误差。详情中列出射速与评估发数，容量和射速本身不额外加分。</p>`:''}
+ ${isMK(gun.id)?'<h3>MK47 · 40 发</h3><p>余烬和鏖战分别采用 700、525 m/s 基础初速，均为 625 发/分。切换时保留兼容的配件和精校策略，前握与护木片上限按对应护木计算。两根枪管都使用 MK47 专属后坐与枪跳曲线。随机幅度参考旧版 PC 表前 15 发。</p>':''}
+ ${gun.id==='k437'?'<h3>K437 · 45 发</h3><p>长矛手长枪管的未精校初速为 862.5 m/s，标准射速约 780 发/分。开镜时间使用 K437 的操控曲线。机匣 1 片、护木 2 片，共 3 片。随机幅度参考旧版 PC 表。</p>':''}
+ ${gun.extraSlots?.[0]?.items.includes('13130000169')?`<p>${gun.id==='svch'?'SVCH 长枪管搭配爆发枪机，前 4 发射速更高。10 发弹匣仅计算前 10 发，较大弹匣同时计算前 10 和 15 发。若要按相同发数比较，可先锁定弹匣。':''}死寂消音器会延长开火间隔，模型按实际射击节奏计算压枪误差。详情中列出射速与评估发数，容量和射速本身不额外加分。</p>`:''}
  <h3>本地数据</h3><p>内置数据随此页面离线保存。自导入枪械存放在当前浏览器的本地数据库，筛选与权重单独保存。移动文件、切换浏览器、清空浏览数据或退出隐私模式可能无法再访问这些数据。请在枪械库中导出 JSON 备份。页面不连接游戏或服务器。</p>`);
 
 
@@ -838,14 +870,14 @@ function storeOp(method,arg){
   });
 }
 function library(){
-  const list=[...guns.values()];
+  const list=libraryList();
   show('本地枪械库',`
    ${list.map((g,i)=>`<div class="item ${g.id===gun.id?'selected':''}">
      <div class="spread"><strong>${esc(g.name)}</strong><span>${g.id===gun.id?'使用中':esc(g.mode||'本地')}</span></div>
-     <p>${g.type==='model'?int(Lab.totalBuilds(g))+' 组配装 · 可自动精校':int(g.rows.length)+' 条配装记录'}　/　${builtin(g.id)?'内置':db?'浏览器本地':'仅本次'}<br>${esc(g.source||'本地录入')}　${esc(g.version)}</p>
+     <p>${g.type==='model'?int(Lab.totalBuilds(g))+' 组配装 · 可自动精校':int(g.rows.length)+' 条配装记录'}　/　${builtin(g.id)?'内置':db?'浏览器本地':'仅本次'}<br>${isMK(g.id)?(g.id==='mk47'?'余烬':'鏖战')+' · 40 发 · 可在筛选区切换枪管<br>':g.id==='k437'?'长矛手长枪管 · 45 发<br>':''}${esc(g.source||'本地录入')}　${esc(g.version)}</p>
      <div class="actions">
       ${g.id===gun.id?'':`<button class="primary" data-go="${i}">切换</button>`}
-      <button class="thin" data-out="${i}">${icon('export')}导出 JSON</button>
+      <button class="thin" data-out="${i}">${icon('export')}导出${isMK(g.id)?'本枪管':''} JSON</button>
       ${builtin(g.id)?'':`${g.type==='records'?`<button class="thin" data-edit="${i}">补充记录</button>`:''}<button class="quiet" data-del="${i}">移除</button>`}
      </div></div>`).join('')}
    <div class="actions"><button class="primary" id="importBtn">${icon('plus')}导入枪械 JSON</button>
@@ -865,7 +897,7 @@ function library(){
       if(db)await storeOp('delete',g.id);
       guns.delete(g.id);
       if(gun.id===g.id)activate(builtins[0]);
-      $('libCount').textContent=idx(guns.size);library();
+      $('libCount').textContent=idx(libraryList().length);library();
     }catch{flash('未能移除，本地记录已保留',true);}
   });
   $('newGun').onclick=()=>manualEntry();
